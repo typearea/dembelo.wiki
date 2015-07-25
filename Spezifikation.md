@@ -18,7 +18,6 @@ Dabei sollen folgende Ziele in den drei Bereichen der Plattform verfolgt werden:
 
 **Backend**: Die Texte müssen eingegeben und gepflegt werden können und sie sollen algorithmusgestützt und redaktionell vernetzt werden. Die Lesepfade und das Leseverhalten der Nutzer soll anonymisiert werden, gelogt und statistisch erfasst. 
 
-
 **Die dahinterstehende Theorie** geht davon aus, dass das Lesen von literarischen Text in digitaler Form durch die Unmenge an Angeboten und Gegenangeboten in Textform verhindert wird.
 
 Die Menge an digitalen Texten ist so angestiegen, dass eine Navigation leserseitig und eine Sichtbarmachung verlagsseitig mit den bisherigen Mitteln nicht mehr möglich ist. 
@@ -29,7 +28,7 @@ Das digitale Lesen das aktuell auf Blogs, Twitter, Facebook und in Onlinemagazin
 
 Mit Dembelo soll eine Plattform geschaffen werden, die demonstriert wie literarische Texte in der Funktionsweise des Internets aufbereitet und gelesen werden können. Um Teilnehmern der klassischen Verlagsbranche die Möglichkeiten der Digitalität zu demonstrieren, Machern aus anderen Medienbereichen wie Serie, Film und Spiel, Text als Form der Inhaltsvermittlung und Ergänzung wieder reizvoll zu machen und um Internetnutzer und Internetleser zu literarischen Texten zu bringen. Aber auch um dem Status „Autor“ zu einer Berufsform mit Grundeinkommen zu verhelfen, weil das Konzept ein anhaltendes und kontinuierliches Schreiben in kleinen Einheiten benötigt.
 
-## Produktübersicht und Einsatz
+## Realisierung
 ### Aktuelle Situation  
 Unter https://github.com/typearea/dembelo wurde ein Repository angelegt, das plattformunabhängig (Windows, Linux und Mac) eine über Vagrant installierbare Version der technischen Basis ermöglicht, um die Entwicklung fortzuführen. Beispielhaft sind bereits zwei Ansichten – Hauptseite und Textanzeige – integriert. 
 
@@ -38,3 +37,8 @@ Der Code steht unter GPL und ist öffentlich verfügbar.
 Enthalten ist ein Webserver, MVC-Framework, diverse Entwicklertools sowie ein Konfigurationsmanagement. Dadurch hat jeder Entwickler dieselbe Konfiguration und Abhängigkeiten müssen nicht mehr bedacht werden.
 
 Die Installation erfolgt anhand der readme.nd die dem Repositoty beiliegt.
+
+### Erste Veröffentlichung
+Im ersten Schritt soll Dembelo als Veröffentlichungsplattform für einen einzigen Entscheidungsroman dienen. Hierfür wird eine Grundfunktionalität in der Datenhaltung, Nutzerverwaltung und Login, sowie eine erste Zahlungshürde benötigt.
+
+Wird fortgesetzt ...
