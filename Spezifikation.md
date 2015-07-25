@@ -41,4 +41,8 @@ Die Installation erfolgt anhand der readme.nd die dem Repositoty beiliegt.
 ### Erste Veröffentlichung
 Im ersten Schritt soll Dembelo als Veröffentlichungsplattform für einen einzigen Entscheidungsroman dienen. Hierfür wird eine Grundfunktionalität in der Datenhaltung, Nutzerverwaltung und Login, sowie eine erste Zahlungshürde benötigt.
 
+Eine Beschreibung der Funktionalität und Nutzungsweise findet sich im folgenden [Video](https://www.dropbox.com/s/rqslzykaq1b26xr/Erstes-Click-Demo.mp4?dl=0) Achtung: Ton sehr leise
+
+Die darin enthaltenen MockUps sind auch als [PDF](https://www.dropbox.com/s/s9u8o4a4wkkpouv/Dembelo.pdf?dl=0) hinterlegt
+
 Wird fortgesetzt ...
