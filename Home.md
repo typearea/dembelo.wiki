@@ -1,0 +1,3 @@
+Willkommen zur Dokumentationsübersicht
+
+[[Spezifikation]]
