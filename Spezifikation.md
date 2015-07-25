@@ -1,6 +1,6 @@
 # Projektbeschreibung
 ## Einführung und Zielbestimmung 
-### Beschreibung des Unternehmens ===
+### Beschreibung des Unternehmens 
 type:area ist ein technischer Hersteller für digitale Textprodukte. Seit fünf Jahren aktiv im Bereich Verlagswesen, eBook Markt und eBook Herstellung, mit Germanistik, Verlagserfahrung und Webentwicklung im Hintergrund.
 
 type:areas Stärke liegt dabei in der Dualität, die sich aus der Kombination eines tiefen, klassischen Verständnisses für Literatur und Publizistik und einem nativen und selbstverständlichen Umgang mit dem Internet und den dahinter stehenden Entwicklungsmethoden.
@@ -31,7 +31,7 @@ Mit Dembelo soll eine Plattform geschaffen werden, die demonstriert wie literari
 
 ## Produktübersicht und Einsatz
 ### Aktuelle Situation  
-Unter [https://github.com/typearea/dembelo https://github.com/typearea/dembelo] wurde ein Repository angelegt, das plattformunabhängig (Windows, Linux und Mac) eine über Vagrant installierbare Version der technischen Basis ermöglicht, um die Entwicklung fortzuführen. Beispielhaft sind bereits zwei Ansichten – Hauptseite und Textanzeige – integriert. 
+Unter https://github.com/typearea/dembelo wurde ein Repository angelegt, das plattformunabhängig (Windows, Linux und Mac) eine über Vagrant installierbare Version der technischen Basis ermöglicht, um die Entwicklung fortzuführen. Beispielhaft sind bereits zwei Ansichten – Hauptseite und Textanzeige – integriert. 
 
 Der Code steht unter GPL und ist öffentlich verfügbar.
 
