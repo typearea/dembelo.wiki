@@ -1,4 +1,4 @@
-= Projektbeschreibung =
+# Projektbeschreibung
 == Einführung und Zielbestimmung ==
 === Beschreibung des Unternehmens ===
 type:area ist ein technischer Hersteller für digitale Textprodukte. Seit fünf Jahren aktiv im Bereich Verlagswesen, eBook Markt und eBook Herstellung, mit Germanistik, Verlagserfahrung und Webentwicklung im Hintergrund.
