@@ -36,12 +36,15 @@ Das Themenfeld ist in 10 Bereiche aufgeteilt.
 * Feld 10 enthält eine Werbegrafik, die beim Anklicken auf den Dembelo Github führt.
 
 **zu 2.**
+
 Zu realisieren ist reiner Fließtext, explizit ohne Überschriften, Einschübe, Bilder, Tabellen oder ähnliches. Der Text wird einspaltig gescrollt, keine irgendwie gearteten Seitenwechsel oder Umbrüche. 
 Der Text soll Silbengetrennt hinterlegt sein, also keine Echtzeitgenerierung beim Aufruf, vergleiche hierzu: [[Silbentrennung]]. 
 Der Text soll barrierefrei codiert sein, um von Hilfsmitteln wie Vorlesesoftware optimal wiedergegeben werden zu können.
 Die Textdarstellung soll auf allen Bildschirmgrößen und -arten möglichst optimal Lesegeeignet sein und auf allen HTML-Rendering-Engines laufen. 
 
 Zur Diskussion und Realisierung vergleiche [[Optimale Lesbarkeit]]
+
+WIRD FORTGESETZT ...
 
 ## Grundfunktionen Frontend
 
