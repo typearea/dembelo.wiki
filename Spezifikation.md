@@ -41,11 +41,23 @@ Enthalten ist ein Webserver, MVC-Framework, diverse Entwicklertools sowie ein Ko
 
 Die Installation erfolgt anhand der readme.nd die dem Repositoty beiliegt.
 
-### Erste Veröffentlichung
-Im ersten Schritt soll Dembelo als Veröffentlichungsplattform für einen einzigen Entscheidungsroman dienen. Hierfür wird eine Grundfunktionalität in der Datenhaltung, Nutzerverwaltung und Login, sowie eine erste Zahlungshürde benötigt.
+### RL1 - Erste Vorführbarkeit
+Im ersten Schritt soll Dembelo zukünftigen Mitwirkenden und Investoren vorführbar gemacht werden. Hierfür wird eine Umfassende Konzeption, Grundfunktionalität in der Datenhaltung und Darstellung, Nutzerverwaltung und Login, sowie die Simulation einer Zahlungshürde benötigt.
 
-Eine Beschreibung der Funktionalität und Nutzungsweise findet sich im folgenden [Video](https://www.dropbox.com/s/rqslzykaq1b26xr/Erstes-Click-Demo.mp4?dl=0) Achtung: Ton sehr leise
+#### Darstellung Frontend
+Benötigt werden vier Darstellungselemente.
 
-Die darin enthaltenen MockUps sind auch als [PDF](https://www.dropbox.com/s/s9u8o4a4wkkpouv/Dembelo.pdf?dl=0) hinterlegt
+1.[Startseite](https://www.dropbox.com/s/19ggoxq86stg70h/Mockup_RL1_Startseite%20%2812%29.png?dl=0)
+2.Textdarstellung
+3.Metadatenausgabe
+4.Optionsauswahl
+
+![Mockup RL1 Startseite in der Dropbox](https://www.dropbox.com/s/19ggoxq86stg70h/Mockup_RL1_Startseite%20%2812%29.png?dl=0)
+
+
+### RL2 - Erste Veröffentlichung
+Im zweiten Schritt soll Dembelo als Veröffentlichungsplattform für einen einzigen Entscheidungsroman dienen. Hierfür wird eine Grundfunktionalität in der Datenhaltung, Nutzerverwaltung und Login, sowie eine erste Zahlungshürde benötigt.
+
+
 
 Wird fortgesetzt ...
