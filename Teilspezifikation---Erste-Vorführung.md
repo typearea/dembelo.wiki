@@ -2,6 +2,16 @@
 
 * [[Silbentrennung]]
 * [[Optimale Lesbarkeit]]
+* [[Semantische Auszeichnung]]
+
+## Datenhaltung
+
+Zu hinterlegen ist ein Text mit zwei bis 3500 Wörtern Inhalt in geeigneter XML Struktur, vergleiche hierzu [[Semantische Auszeichnung]].
+
+Diesem Text sollen zwei Items zugeordnet sein, die aus einem "Namen" und einem "Inhalt" bestehen. 
+
+* **Zuordnung:** Das Themenfeld zu dem der Text gehört. Hier: "Lorem"
+* **Gattung:** Nur Binär, entweder "Einstieg" oder "Vertiefung"
 
 ## Darstellung Frontend
 Benötigt werden folgende Darstellungselemente, hier verlinkt mit den Mockups aus der Dropbox.
