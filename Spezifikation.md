@@ -32,7 +32,7 @@ Mit Dembelo soll diese Kapselung aufgebrochen werden und neu zu schaffende, lite
 Dabei sollen die Qualitätsmaßstäbe und Ideale des klassischen Verlagswesens erhalten bleiben aber alle Methoden und Modelle eines solchen verworfen werden. Das bedeutet, dass sich alle Prozesse dem digitalen Leseverhalten beugen müssen und entsprechend neu entwickelt werden.
 
 ## Realisierung
-### Aktuelle Situation  
+### Ausgangssituation  
 Unter https://github.com/typearea/dembelo wurde ein Repository angelegt, das plattformunabhängig (Windows, Linux und Mac) eine über Vagrant installierbare Version der technischen Basis ermöglicht, um die Entwicklung fortzuführen. Beispielhaft sind bereits zwei Ansichten – Hauptseite und Textanzeige – integriert. 
 
 Der Code steht unter GPL und ist öffentlich verfügbar.
@@ -44,81 +44,7 @@ Die Installation erfolgt anhand der readme.nd die dem Repositoty beiliegt.
 ### RL1 - Erste Vorführbarkeit
 Im ersten Schritt soll Dembelo zukünftigen Mitwirkenden und Investoren vorführbar gemacht werden. Hierfür wird eine Umfassende Konzeption, Grundfunktionalität in der Datenhaltung und Darstellung, Nutzerverwaltung und Login, sowie die Simulation einer Zahlungshürde benötigt.
 
-#### Darstellung Frontend
-Benötigt werden folgende Darstellungselemente, hier verlinkt mit den Mockups aus der Dropbox.
-
-1. [Startseite](https://www.dropbox.com/s/19ggoxq86stg70h/Mockup_RL1_Startseite%20%2812%29.png?dl=0)
-2. [Textdarstellung](https://www.dropbox.com/s/9b5pqkg3g4hi1gi/Mockup_RL1_Text%20%2813%29.png?dl=0)
-3. [Metadatenausgabe](https://www.dropbox.com/s/x0cvs61jj4ftbzx/Mockup_RL1_Metadaten%20%2814%29.png?dl=0)
-4. [Optionsauswahl](https://www.dropbox.com/s/ocjk1cmrwqo1vty/Mockup_RL1_Optionen%20%2815%29.png?dl=0)
-
-**zu 1.**
-
-Auf der Startseite befinden sich drei Knöpfe über die selbe Breite wie das Themenfeld. 
-
-* Der linke Knopf hat das Logo "Neuladen" und ist ausgegraut und ohne Funktion
-* Der mittlere Knopf hat das Logo "Info" und öffnet ein DIV wie in der Ansicht 5
-* Der rechte Knopf hat das Logo "Menü" und öffnet ein Dropdown mit den Optionen Registrieren und Login. Vergleiche hierzu Nutzerverwaltung.
-
-Das Themenfeld ist in 10 Bereiche aufgeteilt.
-* Feld 1 ist ein Slider, dem drei Grafiken hinterlegt sind. Die Anzahl der Grafiken wird durch Punkte zentriert am unteren Rand der Fläche angezeigt Beim Anklicken wechselt die Grafik. Keine weitere Funktion.
-* Feld 2 ist mit einer farbigen Grafik hinterlegt und enthält den Text "Lorem", beim anklicken wird ein zufälliger Text mit der Zuordnung "Lorem" und "Einstieg" aufgerufen.
-* Feld 3 bis 9 mit einer ausgegrauten Grafik hinterlegt und ohne Funktion.
-* Feld 10 enthält eine Werbegrafik, die beim Anklicken auf den Dembelo Github führt.
-
-**zu 2.**
-Zu realisieren ist reiner Fließtext, explizit ohne Überschriften, Einschübe, Bilder, Tabellen oder ähnliches. Der Text wird einspaltig gescrollt, keine irgendwie gearteten Seitenwechsel oder Umbrüche. 
-Der Text soll Silbengetrennt hinterlegt sein, also keine Echtzeitgenerierung beim Aufruf, vergleiche hierzu: [[Silbentrennung]]. 
-Der Text soll barrierefrei codiert sein, um von Hilfsmitteln wie Vorlesesoftware optimal wiedergegeben werden zu können.
-
-Recherchehintergrund:
-
-* http://pxcraft.pub/de/books-in-browsers/
-* http://journal.code4lib.org/articles/10668
-* http://pxcraft.pub/de/
-
-
-Der Text soll auf allen Geräten und Bildschirmbreiten optimal angezeigt werden, dabei ist zu berücksichtigen:
-
-* Proportion zwischen Schriftgröße und Zeilenabstand
-* Geeignete Schriftgröße für die Erstanzeige
-* Geeignete maximale und minimale Schriftgröße
-* Scalierungsschritte der Schriftgröße
-* Geeignete Zeilenlänge
-* Geeignete Positionierung des Textes
-* Geeignete Abstände zum Rand
-
-Innerhalb des Textes wird eine Handhabe für folgende Textelemente benötigt:
-
-* Gedankenstriche
-* Bindestriche
-* Eigennamen
-* Abkürzungen
-
-In der Gestaltung zu optimieren und zu diskutieren sind folgende Bereiche:
-
-**Schriftart**
-
-* Serif oder SanSerif?
-* Zeichenumfang, Realisierung aller Sprachen die auf dem lateinischen Alphabet basieren, aller europäischer Sprachen, aller Sprachen Weltweit?
-* Lizenzierung?
-* Verfügbarkeit auf allen Geräten im Online- und Offlinemodus
-
-**Absatzkennzeichnung**
-
-* Erstzeileneinzug, ja oder nein?
-* wenn ja, Realisierung nichteingezogener Erstabsätze
-* Abstand zwischen Absätzen ja oder nein?
-* Leere Absätze zulassen, ja oder nein?
-* Summierung leerer Absätze erlauben, ja oder nein?
-
-Der Ansatz besteht darin nicht deskriptiv das zu realisieren, was in vorhandenen Büchern vorkommt, sondern präskriptiv vorzugeben, was in digitaler Form wichtig ist und genutzt werden kann. Dabei soll von Literarischen Texten, also narrativer Unterhaltungsliteratur ausgegangen werden und nicht von Fachtexten oder Sachartikeln.
-
-#### Grundfunktionen Frontend
-
-**Schriftgröße skalieren:** Die Scalierung der Schriftgröße soll die einzige Einstellungsoption des Lesers für den Text sein und sich der dafür vom Gerät vorgegebenen Funktionalität bedienen. Auf Mobilgeräten die Zweifingergeste fürs Zoomen, in Browsern die Strg+ +/- Funktion.
-
-**Skip/Zurück:** Belegt auf dem Knopf oben links. Läd diese Funktion den Elternknoten des Lesepfads, ist kein Elternknoten vorhanden wird ein zufälliger Text mit der Zuordnung "Lorem" und "Einstieg" geladen.
+[[Teilspezifikation - Erste Vorführung]]
 
 ### RL2 - Erste Veröffentlichung
 Im zweiten Schritt soll Dembelo als Veröffentlichungsplattform für einen einzigen Entscheidungsroman dienen. Hierfür wird eine Grundfunktionalität in der Datenhaltung, Nutzerverwaltung und Login, sowie eine erste Zahlungshürde benötigt.
