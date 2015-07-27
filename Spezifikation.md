@@ -45,7 +45,7 @@ Die Installation erfolgt anhand der readme.nd die dem Repositoty beiliegt.
 Im ersten Schritt soll Dembelo zukünftigen Mitwirkenden und Investoren vorführbar gemacht werden. Hierfür wird eine Umfassende Konzeption, Grundfunktionalität in der Datenhaltung und Darstellung, Nutzerverwaltung und Login, sowie die Simulation einer Zahlungshürde benötigt.
 
 #### Darstellung Frontend
-Benötigt werden vier Darstellungselemente.
+Benötigt werden folgende Darstellungselemente, hier verlinkt mit den Mockups aus der Dropbox.
 
 1. [Startseite](https://www.dropbox.com/s/19ggoxq86stg70h/Mockup_RL1_Startseite%20%2812%29.png?dl=0)
 2. [Textdarstellung](https://www.dropbox.com/s/9b5pqkg3g4hi1gi/Mockup_RL1_Text%20%2813%29.png?dl=0)
@@ -66,7 +66,59 @@ Das Themenfeld ist in 10 Bereiche aufgeteilt.
 * Feld 3 bis 9 mit einer ausgegrauten Grafik hinterlegt und ohne Funktion.
 * Feld 10 enthält eine Werbegrafik, die beim Anklicken auf den Dembelo Github führt.
 
+**zu 2.**
+Zu realisieren ist reiner Fließtext, explizit ohne Überschriften, Einschübe, Bilder, Tabellen oder ähnliches. Der Text wird einspaltig gescrollt, keine irgendwie gearteten Seitenwechsel oder Umbrüche. 
+Der Text soll Silbengetrennt hinterlegt sein, also keine Echtzeitgenerierung beim Aufruf, vergleiche hierzu: [[Silbentrennung]]. 
+Der Text soll barrierefrei codiert sein, um von Hilfsmitteln wie Vorlesesoftware optimal wiedergegeben werden zu können.
 
+Recherchehintergrund:
+
+* http://pxcraft.pub/de/books-in-browsers/
+* http://journal.code4lib.org/articles/10668
+* http://pxcraft.pub/de/
+
+
+Der Text soll auf allen Geräten und Bildschirmbreiten optimal angezeigt werden, dabei ist zu berücksichtigen:
+
+* Proportion zwischen Schriftgröße und Zeilenabstand
+* Geeignete Schriftgröße für die Erstanzeige
+* Geeignete maximale und minimale Schriftgröße
+* Scalierungsschritte der Schriftgröße
+* Geeignete Zeilenlänge
+* Geeignete Positionierung des Textes
+* Geeignete Abstände zum Rand
+
+Innerhalb des Textes wird eine Handhabe für folgende Textelemente benötigt:
+
+* Gedankenstriche
+* Bindestriche
+* Eigennamen
+* Abkürzungen
+
+In der Gestaltung zu optimieren und zu diskutieren sind folgende Bereiche:
+
+**Schriftart**
+
+* Serif oder SanSerif?
+* Zeichenumfang, Realisierung aller Sprachen die auf dem lateinischen Alphabet basieren, aller europäischer Sprachen, aller Sprachen Weltweit?
+* Lizenzierung?
+* Verfügbarkeit auf allen Geräten im Online- und Offlinemodus
+
+**Absatzkennzeichnung**
+
+* Erstzeileneinzug, ja oder nein?
+* wenn ja, Realisierung nichteingezogener Erstabsätze
+* Abstand zwischen Absätzen ja oder nein?
+* Leere Absätze zulassen, ja oder nein?
+* Summierung leerer Absätze erlauben, ja oder nein?
+
+Der Ansatz besteht darin nicht deskriptiv das zu realisieren, was in vorhandenen Büchern vorkommt, sondern präskriptiv vorzugeben, was in digitaler Form wichtig ist und genutzt werden kann. Dabei soll von Literarischen Texten, also narrativer Unterhaltungsliteratur ausgegangen werden und nicht von Fachtexten oder Sachartikeln.
+
+#### Grundfunktionen Frontend
+
+**Schriftgröße skalieren:** Die Scalierung der Schriftgröße soll die einzige Einstellungsoption des Lesers für den Text sein und sich der dafür vom Gerät vorgegebenen Funktionalität bedienen. Auf Mobilgeräten die Zweifingergeste fürs Zoomen, in Browsern die Strg+ +/- Funktion.
+
+**Skip/Zurück:** Belegt auf dem Knopf oben links. Läd diese Funktion den Elternknoten des Lesepfads, ist kein Elternknoten vorhanden wird ein zufälliger Text mit der Zuordnung "Lorem" und "Einstieg" geladen.
 
 ### RL2 - Erste Veröffentlichung
 Im zweiten Schritt soll Dembelo als Veröffentlichungsplattform für einen einzigen Entscheidungsroman dienen. Hierfür wird eine Grundfunktionalität in der Datenhaltung, Nutzerverwaltung und Login, sowie eine erste Zahlungshürde benötigt.
