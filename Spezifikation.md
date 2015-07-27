@@ -47,12 +47,11 @@ Im ersten Schritt soll Dembelo zukünftigen Mitwirkenden und Investoren vorführ
 #### Darstellung Frontend
 Benötigt werden vier Darstellungselemente.
 
-1.[Startseite](https://www.dropbox.com/s/19ggoxq86stg70h/Mockup_RL1_Startseite%20%2812%29.png?dl=0)
-2.Textdarstellung
-3.Metadatenausgabe
-4.Optionsauswahl
+1. [Startseite](https://www.dropbox.com/s/19ggoxq86stg70h/Mockup_RL1_Startseite%20%2812%29.png?dl=0)
+2. Textdarstellung
+3. Metadatenausgabe
+4. Optionsauswahl
 
-![Mockup RL1 Startseite in der Dropbox](https://www.dropbox.com/s/19ggoxq86stg70h/Mockup_RL1_Startseite%20%2812%29.png?dl=0)
 
 
 ### RL2 - Erste Veröffentlichung
