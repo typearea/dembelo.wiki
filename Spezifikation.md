@@ -49,8 +49,22 @@ Benötigt werden vier Darstellungselemente.
 
 1. [Startseite](https://www.dropbox.com/s/19ggoxq86stg70h/Mockup_RL1_Startseite%20%2812%29.png?dl=0)
 2. [Textdarstellung](https://www.dropbox.com/s/9b5pqkg3g4hi1gi/Mockup_RL1_Text%20%2813%29.png?dl=0)
-3. Metadatenausgabe
-4. Optionsauswahl
+3. [Metadatenausgabe](https://www.dropbox.com/s/x0cvs61jj4ftbzx/Mockup_RL1_Metadaten%20%2814%29.png?dl=0)
+4. [Optionsauswahl](https://www.dropbox.com/s/ocjk1cmrwqo1vty/Mockup_RL1_Optionen%20%2815%29.png?dl=0)
+
+**zu 1.**
+
+Auf der Startseite befinden sich drei Knöpfe über die selbe Breite wie das Themenfeld. 
+
+* Der linke Knopf hat das Logo "Neuladen" und ist ausgegraut und ohne Funktion
+* Der mittlere Knopf hat das Logo "Info" und öffnet ein DIV wie in der Ansicht 5
+* Der rechte Knopf hat das Logo "Menü" und öffnet ein Dropdown mit den Optionen Registrieren und Login. Vergleiche hierzu Nutzerverwaltung.
+
+Das Themenfeld ist in 10 Bereiche aufgeteilt.
+* Feld 1 ist ein Slider, dem drei Grafiken hinterlegt sind. Die Anzahl der Grafiken wird durch Punkte zentriert am unteren Rand der Fläche angezeigt Beim Anklicken wechselt die Grafik. Keine weitere Funktion.
+* Feld 2 ist mit einer farbigen Grafik hinterlegt und enthält den Text "Lorem", beim anklicken wird ein zufälliger Text mit der Zuordnung "Lorem" und "Einstieg" aufgerufen.
+* Feld 3 bis 9 mit einer ausgegrauten Grafik hinterlegt und ohne Funktion.
+* Feld 10 enthält eine Werbegrafik, die beim Anklicken auf den Dembelo Github führt.
 
 
 
