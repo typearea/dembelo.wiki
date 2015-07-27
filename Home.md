@@ -4,4 +4,5 @@ Willkommen zur Dokumentationsübersicht
 
 ## Konzeptionsthemen
 
-[[Silbentrennung]]
+* [[Silbentrennung]]
+* [[Optimale Lesbarkeit]]
