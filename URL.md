@@ -1,0 +1,1 @@
+Die Text-URL soll eindeutig aber nicht fortlaufend sein. Damit jeder Nutzer die URL speichern und weitergeben kann, aus ihr aber nicht die verlinkten Texte ableiten kann.
