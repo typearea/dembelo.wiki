@@ -38,6 +38,7 @@ Dabei sollen die Qualitätsmaßstäbe und Ideale des klassischen Verlagswesens e
 * Minimalismus pur: https://medium.com/hundert-eins/beme-hype-luftblase-oder-marketing-geheimwaffe-d5f14ade8ef3
 * Vernetztes Lesen: https://www.youtube.com/watch?v=SCoivDX3DFY
 * Literatur im Internet: http://www.boersenblatt.net/artikel-start-up__pixelcraftbooks__leipzig.992915.html?nl=newsletter20150722
+* eLit als Internet: http://www.xporc.net/2015/02/28/das-e-book-der-zukunft-ist-anders-sie-kennen-es-bereits/
 
 ## Realisierung
 ### Ausgangssituation  
