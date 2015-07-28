@@ -45,7 +45,7 @@ Zur Diskussion und Realisierung vergleiche [[Optimale Lesbarkeit]]
 
 ### zu 3.
 
-In einem DIV wird die Zuordnung angezeigt. 
+In einem DIV wird die Zuordnung angezeigt. Das CC-by-sa Logo und ein Share-Butten der die [[URL]] des Textes ausgibt
 
 ### zu 4. 
 
