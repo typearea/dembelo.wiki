@@ -65,7 +65,7 @@ Im ersten Schritt soll Dembelo zukünftigen Mitwirkenden und Investoren vorführ
 ### RL2 - Erste Veröffentlichung
 Im zweiten Schritt soll Dembelo als Veröffentlichungsplattform für einen einzigen realen Entscheidungsroman dienen. Hierfür wird ein Import aus [Twine](http://twinery.org/) benötigt, Silbentrennung und die dafür benötigte Anpassung der Darstellung und die Realisierung einer Bezahlhürde über PayPal.
 
-Die Teilspezifikation - "Erste Veröffentlichung" ist abhängig von einer rechtlichen und wirtschaftlichen Positionierung des Systems die erst nach dem Erreichen von Version 1 möglich ist.
+Die [[Teilspezifikation - Erste Veröffentlichung]] ist abhängig von einer rechtlichen und wirtschaftlichen Positionierung des Systems die erst nach dem Erreichen von Version 1 möglich ist.
 
 ### RL3 - Statistische Erfassung der Leserbewegungen
 Die Lesepfade, wie auch die Bewegungen der Nutzer im System müssen geloggt und aufgearbeitet werden. Alternativ zur Zahlungshürde müssen Umfragen geschaltet werden können. 
