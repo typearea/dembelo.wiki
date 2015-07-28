@@ -56,8 +56,6 @@ Im ersten Schritt soll Dembelo zukünftigen Mitwirkenden und Investoren vorführ
 [[Teilspezifikation - Erste Vorführung]]
 
 ### RL2 - Erste Veröffentlichung
-Im zweiten Schritt soll Dembelo als Veröffentlichungsplattform für einen einzigen Entscheidungsroman dienen. Hierfür wird eine Grundfunktionalität in der Datenhaltung, Nutzerverwaltung und Login, sowie eine erste Zahlungshürde benötigt.
-
-
+Im zweiten Schritt soll Dembelo als Veröffentlichungsplattform für einen einzigen Entscheidungsroman dienen. Hierfür wird ein Import aus [Twine](http://twinery.org/) benötigt und die Realisierung einer Bezahlhürde über PayPal.
 
 Wird fortgesetzt ...
