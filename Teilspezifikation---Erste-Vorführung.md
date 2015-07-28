@@ -21,7 +21,7 @@ Benötigt werden folgende Darstellungselemente, hier verlinkt mit den Mockups au
 3. [Metadatenausgabe](https://www.dropbox.com/s/x0cvs61jj4ftbzx/Mockup_RL1_Metadaten%20%2814%29.png?dl=0)
 4. [Optionsauswahl](https://www.dropbox.com/s/ocjk1cmrwqo1vty/Mockup_RL1_Optionen%20%2815%29.png?dl=0)
 
-**zu 1.**
+### zu 1.
 
 Auf der Startseite befinden sich drei Knöpfe über die selbe Breite wie das Themenfeld. 
 
@@ -35,14 +35,21 @@ Das Themenfeld ist in 10 Bereiche aufgeteilt.
 * Feld 3 bis 9 mit einer ausgegrauten Grafik hinterlegt und ohne Funktion.
 * Feld 10 enthält eine Werbegrafik, die beim Anklicken auf den Dembelo Github führt.
 
-**zu 2.**
+### zu 2.
 
-Zu realisieren ist reiner Fließtext, explizit ohne Überschriften, Einschübe, Bilder, Tabellen oder ähnliches. Der Text wird einspaltig gescrollt, keine irgendwie gearteten Seitenwechsel oder Umbrüche. 
-Der Text soll Silbengetrennt hinterlegt sein, also keine Echtzeitgenerierung beim Aufruf, vergleiche hierzu: [[Silbentrennung]]. 
-Der Text soll barrierefrei codiert sein, um von Hilfsmitteln wie Vorlesesoftware optimal wiedergegeben werden zu können.
-Die Textdarstellung soll auf allen Bildschirmgrößen und -arten möglichst optimal Lesegeeignet sein und auf allen HTML-Rendering-Engines laufen. 
+* Zu realisieren ist reiner Fließtext, explizit ohne Überschriften, Einschübe, Bilder, Tabellen oder ähnliches. 
+* Der Text wird einspaltig gescrollt, keine irgendwie gearteten Seitenwechsel oder Umbrüche. 
+* Der Text soll Silbengetrennt hinterlegt sein, also keine Echtzeitgenerierung beim Aufruf, vergleiche hierzu: [[Silbentrennung]]. 
+* Der Text soll barrierefrei codiert sein, um von Hilfsmitteln wie Vorlesesoftware optimal wiedergegeben werden zu können.
+* Die Textdarstellung soll auf allen Bildschirmgrößen und -arten möglichst optimal lesegeeignet sein und auf allen HTML-Rendering-Engines laufen. 
 
 Zur Diskussion und Realisierung vergleiche [[Optimale Lesbarkeit]]
+
+### zu 3.
+
+In einem DIV wird die Zuordnung angezeigt. 
+
+### zu 4. 
 
 WIRD FORTGESETZT ...
 
