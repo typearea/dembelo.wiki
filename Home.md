@@ -4,6 +4,8 @@ Willkommen zur Dokumentationsübersicht
 
 [[Offene Themen]]
 
+[[Entwicklung]]
+
 ## Konzeptionsthemen
 
 * [[Silbentrennung]]
