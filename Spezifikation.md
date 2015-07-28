@@ -31,6 +31,14 @@ Das digitale Lesen das aktuell auf Blogs, Twitter, Facebook und in Onlinemagazin
 Mit Dembelo soll diese Kapselung aufgebrochen werden und neu zu schaffende, literarische Texte auf das Modell des Internets übertragen werden. 
 Dabei sollen die Qualitätsmaßstäbe und Ideale des klassischen Verlagswesens erhalten bleiben aber alle Methoden und Modelle eines solchen verworfen werden. Das bedeutet, dass sich alle Prozesse dem digitalen Leseverhalten beugen müssen und entsprechend neu entwickelt werden.
 
+### Recherchehintergründe
+
+* Pro Granulierung: http://www.buchreport.de/nachrichten/verlage/verlage_nachricht/datum/2015/06/10/rip-mix-sell.htm
+* Contra Granulierung: http://www.deutschlandradiokultur.de/e-book-singles-fuer-99-cent-sind-ein-flop.1270.de.html?dram%3Aarticle_id=322818
+* Minimalismus pur: https://medium.com/hundert-eins/beme-hype-luftblase-oder-marketing-geheimwaffe-d5f14ade8ef3
+* Vernetztes Lesen: https://www.youtube.com/watch?v=SCoivDX3DFY
+* Literatur im Internet: http://www.boersenblatt.net/artikel-start-up__pixelcraftbooks__leipzig.992915.html?nl=newsletter20150722
+
 ## Realisierung
 ### Ausgangssituation  
 Unter https://github.com/typearea/dembelo wurde ein Repository angelegt, das plattformunabhängig (Windows, Linux und Mac) eine über Vagrant installierbare Version der technischen Basis ermöglicht, um die Entwicklung fortzuführen. Beispielhaft sind bereits zwei Ansichten – Hauptseite und Textanzeige – integriert. 
