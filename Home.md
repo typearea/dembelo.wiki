@@ -2,6 +2,8 @@ Willkommen zur Dokumentationsübersicht
 
 [[Spezifikation]]
 
+[[Offene Themen]]
+
 ## Konzeptionsthemen
 
 * [[Silbentrennung]]
