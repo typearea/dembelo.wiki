@@ -7,3 +7,5 @@ Für die Realisierung eines realen, vernetzten Textes wir ein Import aus dem Too
 
 ## Silbentrennung
 Der Realtext muss Silbengetrennt werden und die Textansicht entsprechend angepasst.
+
+* Der Text soll Silbengetrennt hinterlegt sein, also keine Echtzeitgenerierung beim Aufruf, vergleiche hierzu: [[Silbentrennung]]. 
