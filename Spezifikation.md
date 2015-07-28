@@ -55,7 +55,23 @@ Im ersten Schritt soll Dembelo zukünftigen Mitwirkenden und Investoren vorführ
 
 [[Teilspezifikation - Erste Vorführung]]
 
+#### Version 1 ist erreicht, wenn ...
+
+* die technische Funktionsweise des Systems klar ist, 
+* die dafür geeigneten technischen Mittel gewählt und implementiert sind
+* die Darstellung publikumstauglich umgesetzt ist
+* die Nutzerlast getestet ist
+
 ### RL2 - Erste Veröffentlichung
-Im zweiten Schritt soll Dembelo als Veröffentlichungsplattform für einen einzigen Entscheidungsroman dienen. Hierfür wird ein Import aus [Twine](http://twinery.org/) benötigt und die Realisierung einer Bezahlhürde über PayPal.
+Im zweiten Schritt soll Dembelo als Veröffentlichungsplattform für einen einzigen realen Entscheidungsroman dienen. Hierfür wird ein Import aus [Twine](http://twinery.org/) benötigt, Silbentrennung und die dafür benötigte Anpassung der Darstellung und die Realisierung einer Bezahlhürde über PayPal.
+
+Die Teilspezifikation - "Erste Veröffentlichung" ist abhängig von einer rechtlichen und wirtschaftlichen Positionierung des Systems die erst nach dem Erreichen von Version 1 möglich ist.
+
+### RL3 - Statistische Erfassung der Leserbewegungen
+Die Lesepfade, wie auch die Bewegungen der Nutzer im System müssen geloggt und aufgearbeitet werden. Alternativ zur Zahlungshürde müssen Umfragen geschaltet werden können. 
+Darüber hinaus muss ein Konzept für die Vorfinanzierung noch nicht erstellter Texte erstellt und realisiert werden.
+
+### RL4 - Aufstellung eines Redaktionssystems
+Für die Lizenznehmer von Dembelo muss ein Redaktionssystem aufgestellt werden, das Importe aus Twine, LibreOffice sowie über eine Markdown Oberfläche ermöglicht und die Pflege der Verknüpfungen erlaubt. Außerdem muss ein Algorithmus aufgestellt werden, der Verknüpfungen zwischen den einzelnen Lizenznehmern generiert.
 
 Wird fortgesetzt ...
