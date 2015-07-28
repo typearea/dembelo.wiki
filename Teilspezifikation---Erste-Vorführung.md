@@ -1,6 +1,5 @@
 ## Konzeption
 
-* [[Silbentrennung]]
 * [[Optimale Lesbarkeit]]
 * [[Semantische Auszeichnung]]
 
@@ -39,7 +38,6 @@ Das Themenfeld ist in 10 Bereiche aufgeteilt.
 
 * Zu realisieren ist reiner Fließtext, explizit ohne Überschriften, Einschübe, Bilder, Tabellen oder ähnliches. 
 * Der Text wird einspaltig gescrollt, keine irgendwie gearteten Seitenwechsel oder Umbrüche. 
-* Der Text soll Silbengetrennt hinterlegt sein, also keine Echtzeitgenerierung beim Aufruf, vergleiche hierzu: [[Silbentrennung]]. 
 * Der Text soll barrierefrei codiert sein, um von Hilfsmitteln wie Vorlesesoftware optimal wiedergegeben werden zu können.
 * Die Textdarstellung soll auf allen Bildschirmgrößen und -arten möglichst optimal lesegeeignet sein und auf allen HTML-Rendering-Engines laufen. 
 
