@@ -49,6 +49,8 @@ In einem DIV wird die Zuordnung angezeigt. Das CC-by-sa Logo und ein Share-Butte
 
 ### zu 4. 
 
+Angezeigt werden sollen drei gleichberechtigte Optionen. Der ihnen hinterlegte Link/die hinterlegte URL sollen nicht bei Mousover oder durch Browserfunktionen einsichtig sein. Genauso darf die hinterlegte URL nicht aus dem Quellcode ausgelesen werden können. 
+
 WIRD FORTGESETZT ...
 
 ## Grundfunktionen Frontend
