@@ -12,3 +12,4 @@ Willkommen zur Dokumentationsübersicht
 * [[Optimale Lesbarkeit]]
 * [[Semantische Auszeichnung]]
 * [[URL]]
+* [[Monetarisierung]]
