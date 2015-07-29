@@ -1,6 +1,6 @@
 ## verwendete Software
-* PHP: 5.?
-* Symfony: 2.?
+* PHP (5.?)
+* Symfony (2.7.2)
 * Bootstrap
 * jQuery
 * Entwicklungswerkzeuge
@@ -12,3 +12,9 @@
  * Puppet
  * Ubuntu
  * nginx
+
+## Coding Standards
+...
+
+## UnitTests
+...
