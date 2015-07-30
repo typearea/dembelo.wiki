@@ -31,3 +31,6 @@ Wir nutzen die NoSQL-Datenbank MongoDB mit ungefähr folgenden Collections und F
  * Felder: id, Name, Status (aktiv|inaktiv)
 * Autor
  * Felder: id, Name
+
+## Zusätzliche Hilfsprogramme
+Gibt es bevorzugte Programmiersprachen/Technologien, die bei denjenigen Hilfsprogrammen zum Einsatz kommen sollen, welche den Online-Betrieb unterstützen? C++ + Qt?
