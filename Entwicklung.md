@@ -1,11 +1,11 @@
 ## verwendete Software
 * PHP (5.?)
 * Symfony (2.7.2)
-* Bootstrap
-* jQuery
+* Bootstrap (3.3.5)
+* jQuery (1.11.3)
 * Entwicklungswerkzeuge
- * PHPUnit
- * CodeSniffer
+ * PHPUnit (4.4.5)
+ * CodeSniffer (2.3.3)
  * xdebug
 * Composer
 * Vagrant
