@@ -14,10 +14,14 @@
  * nginx
 
 ## Coding Standards
-...
+Mittels CodeSniffer kann der Quellcode nach Formatierungsschwächen durchsucht werden. In Vagrant kann man hierzu folgenden Befehl aufrufen:
+`phpcs --standard=symfony2 /vagrant/www/src`
+
 
 ## UnitTests
-...
+Die vorhandenen Unittests können mit PHPUnit aufgerufen werden:
+
+`vagrant/www $ vendor/phpunit/phpunit/phpunit -c app`
 
 ## Datenbank
 Wir nutzen die NoSQL-Datenbank MongoDB mit ungefähr folgenden Collections und Felder:
