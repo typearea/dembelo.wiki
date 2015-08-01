@@ -26,7 +26,7 @@ Die vorhandenen Unittests können mit PHPUnit aufgerufen werden:
 ## Datenbank
 Wir nutzen die NoSQL-Datenbank MongoDB mit ungefähr folgenden Collections und Felder:
 * User
- * Felder: id, Email, Passwort, Rolle, Created, Readpath
+ * Felder: id, Email, Passwort, Rolle, Created
 * Textnode
  * Felder: id, Text, Author, Created, Themenfeld, Geschichte, Typ (Einstiegstext|weiterführender Text), Status (aktiv|inaktiv)
 * Geschichte
@@ -35,6 +35,8 @@ Wir nutzen die NoSQL-Datenbank MongoDB mit ungefähr folgenden Collections und F
  * Felder: id, Name, Status (aktiv|inaktiv)
 * Autor
  * Felder: id, Name
+* Lesepfad
+ * UserId, TextnodeId, Datum, previous, 
 
 ## Zusätzliche Hilfsprogramme
 Gibt es bevorzugte Programmiersprachen/Technologien, die bei denjenigen Hilfsprogrammen zum Einsatz kommen sollen, welche den Online-Betrieb unterstützen? C++ + Qt?
