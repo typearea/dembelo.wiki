@@ -28,7 +28,7 @@ Wir nutzen die NoSQL-Datenbank MongoDB mit ungefähr folgenden Collections und F
 * User
  * Felder: id, Email, Passwort, Rolle, Created
 * Textnode
- * Felder: id, Text, Author, Created, Themenfeld, Geschichte, Typ (Einstiegstext|weiterführender Text), Status (aktiv|inaktiv)
+ * Felder: id, Text, Author, Created, Themenfeld, Geschichte, Typ (Einstieg|Vertiefung), Status (aktiv|inaktiv)
 * Geschichte
  * Felder: id, Name, Themenfeld, Status (aktiv|inaktiv)
 * Themenfeld (topic)
