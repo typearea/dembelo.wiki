@@ -8,6 +8,7 @@
  * PHPUnit (4.4.5)
  * CodeSniffer (2.3.3)
  * xdebug
+ * Composer (1.0-dev)
 * Composer
 * Vagrant
  * Puppet
