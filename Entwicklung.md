@@ -1,8 +1,9 @@
 ## verwendete Software
 * PHP (5.?)
-* Symfony (2.7.2)
+* Symfony (2.7.3)
 * Bootstrap (3.3.5)
 * jQuery (1.11.3)
+* Twig (1.19.0)
 * Entwicklungswerkzeuge
  * PHPUnit (4.4.5)
  * CodeSniffer (2.3.3)
