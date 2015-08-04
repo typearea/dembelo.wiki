@@ -1,6 +1,6 @@
 Willkommen zur Dokumentationsübersicht
 
-[[Installationsanleitung]]
+[Installation](https://github.com/typearea/dembelo/blob/master/INSTALL.md)
 
 [[Spezifikation]]
 
