@@ -10,11 +10,10 @@ Installation mit Vagrant
 * VirtualBox (Webseite|Installation)
 * Vagrant(Webseite|Download)
 * git (Webseite|Download)
+* NFS-Server
+** unter Windows: vagrant plugin install vagrant-winnfsd (mehr Informationen)
+** unter Linux: mit Hilfe der üblichen Paketverwaltung
 
-NFS-Server
-
-* unter Windows: vagrant plugin install vagrant-winnfsd (mehr Informationen)
-* unter Linux: mit Hilfe der üblichen Paketverwaltung
 
 * Klone das Git-Repository mit: git clone https://github.com/typearea/dembelo.git
 * wechsle in das neu angelegte Verzeichnis dembelo : cd dembelo
