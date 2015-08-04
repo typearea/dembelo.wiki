@@ -51,6 +51,12 @@ In einem DIV wird die Zuordnung angezeigt. Das CC-by-sa Logo und ein Share-Butte
 
 Angezeigt werden sollen drei gleichberechtigte Optionen. Der ihnen hinterlegte Link/die hinterlegte URL sollen nicht bei Mousover oder durch Browserfunktionen einsichtig sein. Genauso darf die hinterlegte URL nicht aus dem Quellcode ausgelesen werden können. 
 
+Vor die Optionen wird ein Dummytext als Zahlungspflichthinweis gesetzt.
+
+Nach dem Anklicken einer Option wird ein Popup/DIV angezeigt, mit dem Hinweis, das hier eine Bezahlhürde liegen würde und der Frage ob man bereit wäre 10 ct zu bezahlen mit der "Ja/Nein" Option. Diese Ansicht ist eine Demo-Funktion und soll im Endprodukt nicht erhalten bleiben.
+
+Betätigt man "Ja" springt man in den entsprechenden Text, betätigt man "nein" landet man wieder im Ursprungstext.
+
 WIRD FORTGESETZT ...
 
 ## Grundfunktionen Frontend
