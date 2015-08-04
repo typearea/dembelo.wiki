@@ -1,5 +1,7 @@
 Willkommen zur Dokumentationsübersicht
 
+[[Installationsanleitung]]
+
 [[Spezifikation]]
 
 [[Offene Themen]]
