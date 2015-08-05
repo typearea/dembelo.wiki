@@ -8,6 +8,8 @@ Willkommen zur Dokumentationsübersicht
 
 [[Entwicklung]]
 
+[Feed für Änderungen im Wiki](https://github.com/typearea/dembelo/wiki.atom)
+
 ## Konzeptionsthemen
 
 * [[Silbentrennung]]
