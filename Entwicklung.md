@@ -15,9 +15,13 @@
  * Ubuntu
  * nginx
 
+## Build Server
+Dembelo nutzt [Travis](https://travis-ci.org/typearea/dembelo) als Build-Server. Dort werden die Composer-Abhängigkeiten installiert und die Unittests aufgerufen. Getestet wird derzeit mit PHP 5.4 und PHP 5.5. HHVM schlug fehl, wird aber auch nicht als relevant eingestuft. PHP 5.6 und PHP 7 wird ebenso wie phpcs noch hinzugefügt.
+
 ## Coding Standards
 Mittels CodeSniffer kann der Quellcode nach Formatierungsschwächen durchsucht werden. In Vagrant kann man hierzu folgenden Befehl aufrufen:
-`phpcs --standard=symfony2 /vagrant/www/src`
+
+`vagrant/www $ phpcs --standard=symfony2 src`
 
 
 ## UnitTests
