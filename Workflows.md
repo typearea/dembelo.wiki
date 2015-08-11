@@ -4,10 +4,10 @@ Derzeit läuft es auf drei Benutzergruppen hinaus:
 2. der Lizenznehmer als Inhaltslieferant
 3. "Admin" als Betreiber der Plattform
 
-## Benutzergrupper Leser
-* Beispiel: Kommissar hat drei Fälle. Wenn ein Leser zwei davon gelesen hat, muss als erster “Weiterlink” auf jeden Fall der dritte Falle genannt werden.
+## Benutzergruppe Leser
+* Beispiel: Kommissar hat drei Fälle. Wenn ein Leser zwei davon gelesen hat, muss als erster “Weiterlink” auf jeden Fall der dritte Fall genannt werden.
 * Nach dem dritten Fall dieses Kommissars sollte es irgendwie die Möglichkeit geben, für einen vierten Fall zu votieren - unabhängig davon, was Lizenznehmer anbieten.
-* Leser zahlt unter Vorbehalt für nocht nicht geschriebene Knoten, beteiligt sich mit einem Betrag x an der Vorfinanzierung eines Strangs für die nächsten drei Monate. Er hinterlegt sich selbst eine Notiz dazu. Nach drei Monaten bekommt er eine Mail: “Willst du weiterhin? ja, nein”. Bei Nein oder keiner Antwort wird die Bezahlung verworfen.
+* Leser zahlt unter Vorbehalt für noch nicht geschriebene Knoten, beteiligt sich mit einem Betrag x an der Vorfinanzierung eines Strangs für die nächsten drei Monate. Er hinterlegt sich selbst eine Notiz dazu. Nach drei Monaten bekommt er eine Mail: “Willst du weiterhin? ja, nein”. Bei Nein oder keiner Antwort wird die Bezahlung verworfen.
 * Der Leser kann auch von einem Blog beispielsweise kommen. Die Vorgehensweise muss beschrieben werden.
 
 ## Benutzergruppe Lizenznehmer
