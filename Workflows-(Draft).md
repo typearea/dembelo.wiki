@@ -10,7 +10,20 @@ Derzeit läuft es auf drei Benutzergruppen hinaus:
 Wenn ein Nutzer erstmalig auf ein Themenfeld (Topic) klickt, wird ihm intern zufällig eine Story zugewiesen. Daraufhin wird der INTRODUCTION-Textnode der Story geladen. Von dort aus können die DEEPENING-Textnodes erreicht werden. Schließt der Leser den Browser, wird bei der nächsten Anmeldung der zuletzt angezeigte Textnode geladen. Bei der gegenwärtigen Darstellung müssen Textnodes auch um Logik-Komponenten ergänzt werden können, um die Bevorzugung des einzigsten noch nicht gelesenen Falls zu realisieren (wirkt sich auch auf [Issue #51](https://github.com/typearea/dembelo/issues/51) aus). Ein weiterer neuer Nicht-Textnode-Bausteintyp ist deshalb nicht eingeführt worden, weil die Textnodes sämtliche Logik enthalten müssen, wenn das INTRODUCTION-Merkmal herangezogen wird, um den Einsprungspunkt zu wählen (d.h. auf andere Baustein-Typen kann nicht verwiesen werden im Moment), und an derselben Stelle auch ausgewählt wird, welchen Fall der Nutzer zuerst zu lesen wünscht. Außerdem wird es sich hierbei wahrscheinlich nicht um einen rein generischen Baustein ohne längeren Text wie z.B. ein generisches Menü (zwecks Trennung von Lesetext und Logik) handeln, sodass auch hier der längere Text für die Ausschmückung der Wahl des Falles (müsste diese dann auch noch kontextualisiert werden?) aus der Datenbank kommen sollte. Wenn gemerkt werden muss, welche Entscheidungen welche Pfade unzugänglich machen, ist man schnell bei einem Textadventure-System und braucht bedeutend mehr Logik. Vielleicht sollte für die erste Version solche Logik ausgespart bleiben, vielleicht sollte sie aus dem Projekt gänzlich ausgeschlossen werden, sodass der Lesefluss rein aus Weiterleitungen besteht, die statisch angeordnet und vorgegeben sind. Der Nutzer kann für jedes Themenfeld (Topic) in unterschiedlichen Storys und Textnodes stehen und diese am letzten Textnode fortsetzen, wenn auf das entsprechende Themenfeld geklickt wird.
 * Nach dem dritten Fall dieses Kommissars sollte es irgendwie die Möglichkeit geben, für einen vierten Fall zu votieren - unabhängig davon, was Lizenznehmer anbieten.
 * Leser zahlt unter Vorbehalt für noch nicht geschriebene Knoten, beteiligt sich mit einem Betrag x an der Vorfinanzierung eines Strangs für die nächsten drei Monate. Er hinterlegt sich selbst eine Notiz dazu. Nach drei Monaten bekommt er eine Mail: “Willst du weiterhin? ja, nein”. Bei Nein oder keiner Antwort wird die Bezahlung verworfen.
-* Der Leser kann auch von einem Blog beispielsweise kommen. Die Vorgehensweise muss beschrieben werden.
+
+### Quereinstieg
+* Jeder Text kann per URL erreicht werden und ist kostenlos, egal ob Einstiegstext oder Vertiefung. 
+* Ein Leser kann am Textende den Text "teilen" dafür wird die URL per Schnittstelle nach Außen geliefert und kann z.B. bei Facebook oder in einem Blogartikel eingebunden werden.
+* Ein Leser des Blogs oder des Facebookprofils klickt diesen Link an und landet in dem entsprechendem Text
+* Vor dem Text, erscheint ein verlinkter Hinweis: "Achtung, Text erfordert Vorwissen."
+* Folgt man der Hinweisverlinkung erscheint ein Popup mit der Information, dass man einem externen Link in einen vertiefenden Textteil gefolgt ist und man ggf. die Hinweise des Verlinkenden berücksichtigen soll, und dass man am Ende des Textteils zum Einleitungstext springen kann.
+* Am Textende wird die Option angeboten zu einem geeigneten Einstiegstext zu springen
+
+Fragen:
+
+* Was mache ich mit Textkonstrukten wie 1000 Tode? Da erfordern die einzelnen Texte kein Vorwissen, der LN kann aber nicht alle Texte ein Einstiege definieren?
+* Was mache ich, wenn der Leser exakt diesen Pfad lesen möchte der zu diesem Textteil führt? Export des Pfades als epub/PDF/txt/etc.? Kosten? Leitsystem?
+
 
 ## Benutzergruppe Lizenznehmer
 * Neue DB-Tabelle “Lizenznehmer”
@@ -28,7 +41,7 @@ Wenn ein Nutzer erstmalig auf ein Themenfeld (Topic) klickt, wird ihm intern zuf
  * semantische Auszeichnung
  * Orthographie- und Grammatikprüfung
  * mind. 2 Verlinkungen; max. 8 Verlinkungen, davon 2 nach außen
- * spätestens in der vierten Ebene muss ein Link nach außen führen
+ * spätestens die vierte Verlinkung muss nach außen führen
 * Fragen:
  * wie bindet der LN in der Twine-Datei einen externen Link ein?
  * wie werden die Entscheidungen gepflegt?
