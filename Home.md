@@ -3,7 +3,7 @@ Willkommen zur Dokumentationsübersicht
 [Installation](https://github.com/typearea/dembelo/blob/master/INSTALL.md)
 
 [[Spezifikation]]
-* [[Workflows]]
+* [[Workflows-(Draft)]]
 
 [[Offene Themen]]
 
