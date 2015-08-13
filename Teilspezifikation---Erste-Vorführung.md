@@ -45,10 +45,10 @@ Mit dem Abschluss von MS 1 ist auch Version 1 der Software abgeschlossen.
 
 ## Konzepte und Diskussionen
 * [[Konzeption Datenhaltung]] – Enthält Konzept für Textknoten, Metadaten und Verlinkung
-* [[Optimale Lesbarkeit]] – Enthält Gestaltungskonzept für Startseite und Textansicht
-* [[Nutzerverwaltung]]
-* [[Workflows]]
-* [[Datenimport]]
+* [[Konzeption Lesbarkeit]] – Enthält Gestaltungskonzept für Startseite und Textansicht
+* [[Konzeption Nutzerverwaltung]]
+* [[Konzeption Workflows]]
+* [[Konzeption Datenimport]]
 
 ## Design
 
