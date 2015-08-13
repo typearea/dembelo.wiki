@@ -48,6 +48,25 @@ Mit dem Abschluss von MS 1 ist auch Version 1 der Software abgeschlossen.
 * [[Optimale Lesbarkeit]] – Enthält Gestaltungskonzept für Startseite und Textansicht
 * [[Nutzerverwaltung]]
 * [[Workflows]]
+* [[Datenimport]]
+
+## Design
+
+Benötigt wird ein Designkonzept mit:
+* Einem modernen Farbschema. Gedeckt, zurückhaltend, kontrastreich, bevorzugt S/W oder Grau
+* Einheitliche Gestaltung für Buttens und Formularelemente
+* Hintergrundkonzept und "Rahmen" für die Themenfelder auf der Startseite
+* Logo (Bevorzugt Oktopus wegen der 8 Optionen)
+
+Das Design muss in CSS umgesetzt werden, Responsive und für alle Ausgabegeräte angepasst sein.
+
+## Typographie
+
+Folgende Aspekte müssen diskutiert und beschlossen werden:
+* Textart (Zu Diskutieren: Serifen? Ja/Nein)
+* Nutzungsbedingungen und/oder Lizenz der Schriftart
+* Farbkontrast Hintergrund Schrift (Der Hintergrund sollte nicht strahlend weiß sein, weil das schon ziemlich hell ist, Invers-Funktion)
+* Schriftgröße in Abhängigkeit zur Auflösung/Bildschirmgröße
 
 ## Darstellung und Verhalten Frontend
 Benötigt werden folgende Darstellungselemente, hier verlinkt mit den Mockups aus der Dropbox.
@@ -98,9 +117,9 @@ Zur Diskussion und Realisierung vergleiche [[Optimale Lesbarkeit]]
 
 ![Metadaten](http://www.typearea.de/wp-content/gallery/dembelo/Mockup_RL1_Metadaten-14.png)
 
-In einem DIV wird die Zuordnung angezeigt. Das CC-by-sa Logo und ein Share-Butten der die [[URL]] des Textes ausgibt
+In einem DIV wird der Lizenznehmer, ggf. Story, Autor, Artdirektor angezeigt. Das CC-by-sa Logo und ein Share-Butten der die [[URL]] des Textes ausgibt.
 
-### Optionsauswahl
+### Kopplung
 
 ![Kopplung](http://www.typearea.de/wp-content/gallery/dembelo/Mockup_RL1_Optionen-15.png)
 
@@ -108,14 +127,17 @@ Angezeigt werden sollen drei gleichberechtigte Optionen. Der ihnen hinterlegte L
 
 Vor die Optionen wird ein Dummytext als Zahlungspflichthinweis gesetzt.
 
-Nach dem Anklicken einer Option wird ein Popup/DIV angezeigt, mit dem Hinweis, das hier eine Bezahlhürde liegen würde und der Frage ob man bereit wäre 10 ct zu bezahlen mit der "Ja/Nein" Option. Diese Ansicht ist eine Demo-Funktion und soll im Endprodukt nicht erhalten bleiben.
+Nach dem Anklicken einer Option wird ein Popup/DIV angezeigt, mit dem Hinweis, das hier eine Bezahlhürde liegen würde und der Frage ob man bereit wäre 10 ct zu bezahlen mit einer "Ja/Nein" Option. Diese Ansicht ist eine Demo-Funktion und soll im Endprodukt nicht erhalten bleiben.
 
 Betätigt man "Ja" springt man in den entsprechenden Text, betätigt man "nein" landet man wieder im Ursprungstext.
 
-WIRD FORTGESETZT ...
+##Benötigte Testdaten
 
-## Grundfunktionen Frontend
+Für die Vorführung werden folgende Datensätze benötigt:
 
-**Schriftgröße skalieren:** Die Scalierung der Schriftgröße soll die einzige Einstellungsoption des Lesers für den Text sein und sich der dafür vom Gerät vorgegebenen Funktionalität bedienen. Auf Mobilgeräten die Zweifingergeste fürs Zoomen, in Browsern die Strg+ +/- Funktion.
-
-**Skip/Zurück:** Belegt auf dem Knopf oben links. Läd diese Funktion den Elternknoten des Lesepfads, ist kein Elternknoten vorhanden wird ein zufälliger Text mit der Zuordnung "Lorem" und "Einstieg" geladen.
+* TEST_LIZENZNEHMER: Muster Verlag
+* TEST_BENUTZER: Muster Autor
+* TEST_DATEI: Lorem, mit TEST_STORY: Lorem (Hierarchische Vernetzung)
+* TEST_DATEI: Kurzgeschichten, mit Kurzgeschichtensammlung (Gleichwertige Vernetzung)
+* LESER: Können mit der eigenen eMail-Adresse angelegt werden.
+* ggf. zu ergänzen
