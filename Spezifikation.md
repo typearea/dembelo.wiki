@@ -31,6 +31,16 @@ Das digitale Lesen das aktuell auf Blogs, Twitter, Facebook und in Onlinemagazin
 Mit Dembelo soll diese Kapselung aufgebrochen werden und neu zu schaffende, literarische Texte auf das Modell des Internets übertragen werden. 
 Dabei sollen die Qualitätsmaßstäbe und Ideale des klassischen Verlagswesens erhalten bleiben aber alle Methoden und Modelle eines solchen verworfen werden. Das bedeutet, dass sich alle Prozesse dem digitalen Leseverhalten beugen müssen und entsprechend neu entwickelt werden.
 
+### Begriffsbildung
+
+Um Dembelo von der klassischen Literaturwissenschaft und Inhaltsproduktion abzugrenzen, sind Begriffe wie Text, Geschichte oder gar Buch zu vermeiden. Stattdessen sollen folgende Begriffe geprägt werden.
+
+* **TEXTKNOTEN / TEXT NODE** – Bei einem Knoten handelt es sich um eine Texteinheit von mindestens 2 und maximal 3500 Wörtern, die mit mindestens 2 maximal 8 anderen Knoten verbunden ist.
+* **ZUGANGSKNOTEN / ACCESS NODE** – Ist ein Knoten, der bei der Anwahl eines Themenfelds bei der Zufälligen Textauswahl berücksichtigt wird und einem Themenfeld zugeordnet ist.
+* **KOPPLUNG / HITCH** – Ist die Verbindung zwischen zwei Knoten
+* *Wird fortgesetzt*
+
+
 ### Recherchehintergründe
 
 * Pro Granulierung: http://www.buchreport.de/nachrichten/verlage/verlage_nachricht/datum/2015/06/10/rip-mix-sell.htm
