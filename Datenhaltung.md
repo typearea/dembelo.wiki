@@ -20,3 +20,9 @@ Vergleiche: [Datenbank](https://github.com/typearea/dembelo/wiki/Entwicklung#dat
 **Zu bedenken**
 
 * Es gibt in der Regel keinen Autor – Die meisten Texte entstehen kooperativ, sie werden eher durch einen Artdirector repräsentiert, als durch die ausführenden Schreiber, die sich gegenseitig mehrmals überarbeiten werden und auf die Zuarbeit von Hilfskräften aus der Recherche zugreifen.
+
+##Metadaten (erste Notizen)
+
+* **ACCESS** Nur Binär, Ja|Nein
+* **Themenfeld:** Jedem Einstiegsknoten wird ein Themenfeld zugeordnet.
+* **Zuordnung:** Jedem Textknoten KANN eine "Geschichte" zugeordnet werden. 
