@@ -20,13 +20,13 @@ Mit dem Abschluss von MS 1 ist auch Version 1 der Software abgeschlossen.
 2. Reiner Text wird bestmöglich angezeigt
 3. Die Zahlungshürde ist gestaltet und getextet
 4. Der Kopplungsbereich ist gestaltet
-5. Login und Registrierung ist gestaltet
+5. Login ist gestaltet
 6. Metadatenausgabe ist gestaltet
 7. Der Ansichtsdummy des Lesezeichens ist gestaltet
 
 ###Funktionalität
 
-1. Ein Leser kann sich registrieren, einloggen und ausloggen
+1. Ein Leser kann sich einloggen und ausloggen
 2. Ein Leser kann ein Themenfeld anklicken und wird durch einen Zufallsgenerator zu einem Zugangsknoten geleitet.
 3. Über die Kopplung gelangt ein Leser mittels der Zahlungshürde zu einem weiteren Textknoten
 4. Die Zahlungshürde fragt die Zahlungsbereitschaft ab: Ja/Nein und verhält sich entsprechend
@@ -117,7 +117,7 @@ Zur Diskussion und Realisierung vergleiche [[Optimale Lesbarkeit]]
 
 ![Metadaten](http://www.typearea.de/wp-content/gallery/dembelo/Mockup_RL1_Metadaten-14.png)
 
-In einem DIV wird der Lizenznehmer, ggf. Story, Autor, Artdirektor angezeigt. Das CC-by-sa Logo und ein Share-Butten der die [[URL]] des Textes ausgibt.
+In einem DIV wird der Lizenznehmer, ggf. Story, Autor, Artdirektor angezeigt. Das CC-by-sa Logo und ein Share-Button der die [[URL]] des Textes ausgibt.
 
 ### Kopplung
 
