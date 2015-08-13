@@ -1,8 +1,8 @@
 Diese Teilspezifikation beschreibt, was geschehen sein muss, um den Meilenstein 1 - Erste Vorführbarkeit abzuschließen.
 
 1. Es gibt ein Konzept der Datenhaltung
-2. Die Startseite ist gestaltet und klickbar
 3. Es gibt ein Konzept für leseoptimierte Textanzeige
+2. Die Startseite ist gestaltet und klickbar
 4. Der Text wird bestmöglich angezeigt, ohne Silbentrennung oder Auszeichnungen
 5. Es gibt ein Konzept für die Silbentrennung
 6. Es gibt eine Registrierung und einen Login
