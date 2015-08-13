@@ -23,6 +23,9 @@ Vergleiche: [Datenbank](https://github.com/typearea/dembelo/wiki/Entwicklung#dat
 
 ##Metadaten (erste Notizen)
 
-* **ACCESS** Nur Binär, Ja|Nein
+Einem Textknoten sollen Items zugeordnet sein, die aus einem "Namen" und einem "Inhalt" bestehen. 
+
+**Items**
+* **ACCESS** Nur Binär, Ja|Nein Vergleiche Issue #66
 * **Themenfeld:** Jedem Einstiegsknoten wird ein Themenfeld zugeordnet.
 * **Zuordnung:** Jedem Textknoten KANN eine "Geschichte" zugeordnet werden. 
