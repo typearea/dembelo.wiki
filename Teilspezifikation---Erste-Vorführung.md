@@ -28,11 +28,12 @@ Mit dem Abschluss von MS 1 ist auch Version 1 der Software abgeschlossen.
 
 1. Ein Leser kann sich registrieren, einloggen und ausloggen
 2. Ein Leser kann ein Themenfeld anklicken und wird durch einen Zufallsgenerator zu einem Zugangsknoten geleitet.
-3. Über die Kopplung gelangt ein Leser über die Zahlungshürde zu einem weiteren Textknoten
+3. Über die Kopplung gelangt ein Leser mittels der Zahlungshürde zu einem weiteren Textknoten
 4. Die Zahlungshürde fragt die Zahlungsbereitschaft ab: Ja/Nein und verhält sich entsprechend
-5. Der Leser kann zum vorangegangenen Textknoten zurückkehren, oder einen anderen Zufallstextknoten aufrufen
+5. Der Leser kann zum vorangegangenen Textknoten zurückkehren und einen anderen Zugangsknoten aufrufen
 6. Der Lizenznehmer kann twine-Dateien hochladen und aktualisieren
 7. Twinedateien werden auf Verlinkungsebene validiert und nicht valide Textknoten werden ausgegeben.
+8. Textknoten können erste Metadaten angefügt werden
 
 ###Vorführaufbau
 
@@ -42,43 +43,11 @@ Mit dem Abschluss von MS 1 ist auch Version 1 der Software abgeschlossen.
 4. Die Textknoten enthalten reinen Text, ohne semantische Auszeichnung 
 5. Kopplungen sind nur innerhalb der twine-Datei möglich, Endknoten werden als nicht valide angezeigt
 
-## Konzept und Diskussionen
+## Konzepte und Diskussionen
 * [[Datenhaltung]] – Enthält Konzept für Textknoten, Metadaten und Verlinkung
 * [[Optimale Lesbarkeit]] – Enthält Gestaltungskonzept für Startseite und Textansicht
-
-## Bedingungen
-
-### Fürs Frontend
-
-* Die Startseite ist ansprechend gestaltet und im Browser wie auch auf Mobilgeräten getestet und lauffähig 
-* Die Textansicht ist leseoptimiert und ansprechend gestaltet 
-* Man kann sich Registrieren, einloggen und ausloggen
-* Der Login wird bei erster Zahlung eingefordert
-* Die Optionen sind Vorhanden und verlinkt
-* Bei Auswahl einer Option wird eine simulierte Bezahlhürde ausgelöst
-
-
-### Fürs Backend
-* Es ist ein TEST_LN mit einem TEST_BENUTZER angelegt
-* Es gibt ein Backend in das der TEST_BENUTZER eine TEST_DATEI im Twine-Format hochladen und aktualisieren kann.
-* Es gibt eine Validierung der Vernetzung und eine Handhabung nicht valider Knoten
-* Es gibt LN-EIGENE, LN-FREMDE und EXTERNE Verlinkungen, die über Twine gepflegt werden können und valide sind.
-
-### Datenhaltung
-* Es gibt eine Handhabung für Knoten und Access-Knoten
-* Es gibt eine Handhabung für LN-EIGENE, LN-FREMDE und EXTERNE Verlinkungen in den Optionen
-* Es gibt eine Handhabung für Metadaten
-* Es gibt eine Benutzerverwaltung für Leser und Lizensnehmer
-
-## Datenhaltung
-
-Zu hinterlegen ist ein Text mit 2 bis 3500 Wörtern Inhalt in geeigneter XML Struktur, vergleiche hierzu [[Semantische Auszeichnung]].
-
-Diesem Text sollen drei Items zugeordnet sein, die aus einem "Namen" und einem "Inhalt" bestehen. 
-
-* **Gattung:** Nur Binär, entweder "Einstieg" oder "Vertiefung"
-* **Themenfeld:** Jedem Textknoten der Gattung: Einstieg wird ein Themenfeld zugeordnet. Hier: "Vorführung"
-* **Zuordnung:** Jedem Textknoten KANN eine "Geschichte" zugeordnet werden. Hier: "Lorem"
+* [[Nutzerverwaltung]]
+* [[Workflows]]
 
 ## Darstellung Frontend
 Benötigt werden folgende Darstellungselemente, hier verlinkt mit den Mockups aus der Dropbox.
@@ -88,7 +57,9 @@ Benötigt werden folgende Darstellungselemente, hier verlinkt mit den Mockups au
 3. [Metadatenausgabe](https://www.dropbox.com/s/x0cvs61jj4ftbzx/Mockup_RL1_Metadaten%20%2814%29.png?dl=0)
 4. [Optionsauswahl](https://www.dropbox.com/s/ocjk1cmrwqo1vty/Mockup_RL1_Optionen%20%2815%29.png?dl=0)
 
-### zu 1.
+### Startseite
+
+![Mockup Startseite](http://www.typearea.de/wp-content/gallery/dembelo/Mockup_RL1_Startseite-12.png)
 
 Auf der Startseite befinden sich drei Knöpfe über die selbe Breite wie das Themenfeld. 
 
@@ -102,7 +73,9 @@ Das Themenfeld ist in 10 Bereiche aufgeteilt.
 * Feld 3 bis 9 mit einer ausgegrauten Grafik hinterlegt und ohne Funktion.
 * Feld 10 enthält eine Werbegrafik, die beim Anklicken auf den Dembelo Github führt.
 
-### zu 2.
+### Textdarstellung
+
+![Textansicht](http://www.typearea.de/wp-content/gallery/dembelo/Mockup_RL1_Text-13.png)
 
 * Zu realisieren ist reiner Fließtext, explizit ohne Überschriften, Einschübe, Bilder, Tabellen oder ähnliches. 
 * Der Text wird einspaltig gescrollt, keine irgendwie gearteten Seitenwechsel oder Umbrüche. 
@@ -111,11 +84,15 @@ Das Themenfeld ist in 10 Bereiche aufgeteilt.
 
 Zur Diskussion und Realisierung vergleiche [[Optimale Lesbarkeit]]
 
-### zu 3.
+### Metadaten
+
+![Metadaten](http://www.typearea.de/wp-content/gallery/dembelo/Mockup_RL1_Metadaten-14.png)
 
 In einem DIV wird die Zuordnung angezeigt. Das CC-by-sa Logo und ein Share-Butten der die [[URL]] des Textes ausgibt
 
-### zu 4. 
+### Optionsauswahl
+
+![Kopplung](http://www.typearea.de/wp-content/gallery/dembelo/Mockup_RL1_Optionen-15.png)
 
 Angezeigt werden sollen drei gleichberechtigte Optionen. Der ihnen hinterlegte Link/die hinterlegte URL sollen nicht bei Mousover oder durch Browserfunktionen einsichtig sein. Genauso darf die hinterlegte URL nicht aus dem Quellcode ausgelesen werden können. 
 
