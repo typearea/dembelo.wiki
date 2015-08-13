@@ -92,6 +92,8 @@ Aussehen:
 
 Zur Diskussion und Realisierung vergleiche [[Optimale Lesbarkeit]]
 
+**Issues:** #69 - Lesebereich einschränken
+
 ### Metadaten
 
 ![Metadaten](http://www.typearea.de/wp-content/gallery/dembelo/Mockup_RL1_Metadaten-14.png)
