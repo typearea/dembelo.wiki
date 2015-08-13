@@ -60,15 +60,6 @@ Mit dem Abschluss von MS 1 ist auch Version 1 der Software abgeschlossen.
 * Es gibt eine Handhabung für Metadaten
 * Es gibt eine Benutzerverwaltung für Leser und Lizensnehmer
 
-## Begriffsbildung
-
-Um Dembelo von der klassischen Literaturwissenschaft und Inhaltsproduktion abzugrenzen, sind Begriffe wie Text, Geschichte oder gar Buch zu vermeiden. Stattdessen sollen folgende Begriffe geprägt werden.
-
-* **KNOTEN / NODE** – Bei einem Knoten handelt es sich um eine Texteinheit von mindestens 2 und maximal 3500 Wörtern, die mit mindestens 2 maximal 8 anderen Knoten verbunden ist.
-* **ZUGANGSKNOTEN / ACCESS-NODE** – Ist ein Knoten, der bei der Anwahl eines Themenfelds bei der Zufälligen Textauswahl berücksichtigt wird und einem Themenfeld zugeordnet ist.
-* **KOPPLUNG / HITCH** – Ist die Verbindung zwischen zwei Knoten
-* *Wird fortgesetzt*
-
 ## Datenhaltung
 
 Zu hinterlegen ist ein Text mit 2 bis 3500 Wörtern Inhalt in geeigneter XML Struktur, vergleiche hierzu [[Semantische Auszeichnung]].
