@@ -38,6 +38,8 @@ Um Dembelo von der klassischen Literaturwissenschaft und Inhaltsproduktion abzug
 * **TEXTKNOTEN / TEXT NODE** – Bei einem Knoten handelt es sich um eine Texteinheit von mindestens 2 und maximal 3500 Wörtern, die mit mindestens 2 maximal 8 anderen Knoten verbunden ist.
 * **ZUGANGSKNOTEN / ACCESS NODE** – Ist ein Knoten, der bei der Anwahl eines Themenfelds bei der Zufälligen Textauswahl berücksichtigt wird und einem Themenfeld zugeordnet ist.
 * **KOPPLUNG / HITCH** – Ist die Verbindung zwischen zwei Knoten
+* **THEMENFELD / TOPIC** – Abstrakte Gruppierung von Stories. Beispiel: Krimi, Fantasy.
+* **STORY** – Dient der konkreten Gruppierung von Textknoten-Ketten. Die verschiedenen Textknoten-Ketten haben inhaltlich und/oder thematisch etwas gemeinsam und werden deshalb unter der Story gruppiert, Überschneidungen mit anderen Stories oder gar Themenfeldern gibt es jedoch nicht. Beispiel: Eine Story gruppiert sämtliche Fälle (Textknoten-Ketten) eines Krimi-Detektivs oder verschiedene Episoden (Textknoten-Ketten) einer Fantasy-Geschichte, die nicht sämtlich miteinander verbunden sind, sondern sich hinreichend voneinander abgrenzen lassen (durch den zeitlichen Verlauf beispielsweise).
 * *Wird fortgesetzt*
 
 
