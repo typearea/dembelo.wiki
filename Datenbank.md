@@ -1,6 +1,6 @@
 Wir nutzen die NoSQL-Datenbank MongoDB mit ungefähr folgenden Collections und Feldern
 
-## User
+## user
 * Felder:
  * id (Id)
  * email (String)
@@ -9,17 +9,40 @@ Wir nutzen die NoSQL-Datenbank MongoDB mit ungefähr folgenden Collections und F
  * created (tbd)
  * active (tbd)
 
-## Textnode
- * Felder: id, Text, Author, Created, Themenfeld, Geschichte, Typ (Einstieg|Vertiefung), Status (aktiv|inaktiv)
+## textnode
+* Felder
+ * id (Id)
+ * text (String)
+ * author_id (ObjectId)
+ * created (Date)
+ * topic_id (ObjectId): Themenfeld
+ * story_id (ObjectId)
+ * type (Int): (introduction|deepening)
+ * status (Int): (inactive|active)
 
-## Geschichte
- * Felder: id, Name, Themenfeld, Status (aktiv|inaktiv)
+## story
+* Felder
+ * id (Id)
+ * name (String)
+ * topic_id (ObjectId): Themenfeld
+ * status (Int): (inactive|active)
 
-## Themenfeld (topic)
- * Felder: id, Name, Status (aktiv|inaktiv)
+## topic (Themenfelder)
+* Felder
+ * id (Id)
+ * name (String)
+ * status (Int): (inactive|active)
 
-## Autor
- * Felder: id, Name
+## author
+* Felder
+ * id (Id)
+ * name (String)
+ * status (Int): (inactive|active)
 
-## Lesepfad
- * UserId, TextnodeId, Datum, previous, 
+## readpath
+* Felder
+ * id
+ * user_id
+ * textnode_id
+ * timestamp
+ * previous_textnode_id
