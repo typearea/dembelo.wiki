@@ -2,7 +2,8 @@ Diese Teilspezifikation beschreibt, was geschehen sein muss, um den [Meilenstein
 
 Mit dem Abschluss von MS 1 ist auch Version 1 der Software abgeschlossen.
 
-##Funktionsweise des Systems (Konzeption)
+##Bedingungen
+###Funktionsweise des Systems (Konzeption)
 
 1. Es gibt ein Konzept der Datenhaltung
 2. Es gibt ein Konzept für Textknoten
@@ -11,8 +12,9 @@ Mit dem Abschluss von MS 1 ist auch Version 1 der Software abgeschlossen.
 5. Es gibt ein Konzept für den Textimport
 6. Es gibt ein Konzept für die Nutzerverwaltung
 7. Es gibt ein Konzept des Backends
+8. Die Workflows sind definiert
 
-##Darstellung 
+###Darstellung 
 
 1. Die Startseite ist gestaltet und klickbar
 2. Reiner Text wird bestmöglich angezeigt
@@ -22,7 +24,7 @@ Mit dem Abschluss von MS 1 ist auch Version 1 der Software abgeschlossen.
 6. Metadatenausgabe ist gestaltet
 7. Der Ansichtsdummy des Lesezeichens ist gestaltet
 
-##Funktionalität
+###Funktionalität
 
 1. Ein Leser kann sich registrieren, einloggen und ausloggen
 2. Ein Leser kann ein Themenfeld anklicken und wird durch einen Zufallsgenerator zu einem Zugangsknoten geleitet.
@@ -32,9 +34,17 @@ Mit dem Abschluss von MS 1 ist auch Version 1 der Software abgeschlossen.
 6. Der Lizenznehmer kann twine-Dateien hochladen und aktualisieren
 7. Twinedateien werden auf Verlinkungsebene validiert und nicht valide Textknoten werden ausgegeben.
 
+###Vorführaufbau
+
+1. Es gibt einen Lizenznehmer TEST_LN, mit einem Testnutzer TEST_USER
+2. TEST_USER kann bis zu acht twine-Dateien mit bis zu acht Zugangsknoten hochladen
+3. Die Testdateien haben beliebig viele Textknoten die jeweils zwei bis acht Kopplungen aufweisen
+4. Die Textknoten enthalten reinen Text, ohne semantische Auszeichnung 
+5. Kopplungen sind nur innerhalb der twine-Datei möglich, Endknoten werden als nicht valide angezeigt
+
 ## Konzept und Diskussionen
 * [[Datenhaltung]] – Enthält Konzept für Textknoten, Metadaten und Verlinkung
-* [[Optimale Lesbarkeit]] – Enthält Gestaltungskonzept für Startseite und Textansich
+* [[Optimale Lesbarkeit]] – Enthält Gestaltungskonzept für Startseite und Textansicht
 
 ## Bedingungen
 
