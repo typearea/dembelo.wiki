@@ -49,7 +49,7 @@ Mit dem Abschluss von MS 1 ist auch Version 1 der Software abgeschlossen.
 * [[Nutzerverwaltung]]
 * [[Workflows]]
 
-## Darstellung Frontend
+## Darstellung und Verhalten Frontend
 Benötigt werden folgende Darstellungselemente, hier verlinkt mit den Mockups aus der Dropbox.
 
 1. [Startseite](https://www.dropbox.com/s/19ggoxq86stg70h/Mockup_RL1_Startseite%20%2812%29.png?dl=0)
@@ -67,11 +67,18 @@ Auf der Startseite befinden sich drei Knöpfe über die selbe Breite wie das The
 * Der mittlere Knopf hat das Logo "Info" und öffnet ein DIV wie in der Ansicht 5
 * Der rechte Knopf hat das Logo "Menü" und öffnet ein Dropdown mit den Optionen Registrieren und Login. Vergleiche hierzu Nutzerverwaltung.
 
-Das Themenfeld ist in 10 Bereiche aufgeteilt.
+Das **Themenfeld** ist in 10 Bereiche aufgeteilt.
 * Feld 1 ist ein Slider, dem drei Grafiken hinterlegt sind. Die Anzahl der Grafiken wird durch Punkte zentriert am unteren Rand der Fläche angezeigt Beim Anklicken wechselt die Grafik. Keine weitere Funktion.
 * Feld 2 ist mit einer farbigen Grafik hinterlegt und enthält den Text "Lorem", beim anklicken wird ein zufälliger Text mit der Zuordnung "Lorem" und "Einstieg" aufgerufen.
 * Feld 3 bis 9 mit einer ausgegrauten Grafik hinterlegt und ohne Funktion.
 * Feld 10 enthält eine Werbegrafik, die beim Anklicken auf den Dembelo Github führt.
+
+Aussehen:
+* Auch auf Monitoren, soll die Darstellung eher im "Hochkant"-Format erfolgen, da dies auch der Textdarstellung entspricht.
+
+**Frage:** Design?
+
+**Issues:** #53 - Gestaltung des Hauptmenüs
 
 ### Textdarstellung
 
@@ -81,6 +88,7 @@ Das Themenfeld ist in 10 Bereiche aufgeteilt.
 * Der Text wird einspaltig gescrollt, keine irgendwie gearteten Seitenwechsel oder Umbrüche. 
 * Der Text soll barrierefrei codiert sein, um von Hilfsmitteln wie Vorlesesoftware optimal wiedergegeben werden zu können.
 * Die Textdarstellung soll auf allen Bildschirmgrößen und -arten möglichst optimal lesegeeignet sein und auf allen HTML-Rendering-Engines laufen. 
+* Zu berücksichtigen ist, dass der Text gescrollt wird, daher kann er auch auf breiten Monitoren nur in einer Spalte dargestellt werden. Die Zeilenlänge muss optimiert werden, der Freiraum irgendwie abgedunkelt, damit der Monitor nicht so hell strahlt.
 
 Zur Diskussion und Realisierung vergleiche [[Optimale Lesbarkeit]]
 
