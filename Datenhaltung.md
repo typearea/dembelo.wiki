@@ -1,10 +1,15 @@
-**Dies ist ein Konzeptionsartikel, der Diskutiert werden kann und soll!**
+**Dies ist ein Konzeptionsartikel, der diskutiert werden kann und soll!**
+
+***
 
 Vergleiche: [Datenbank](https://github.com/typearea/dembelo/wiki/Entwicklung#datenbank)
 
-## Logik
+## Die Konzeption ist abgeschlossen wenn ...
+* es eine Handhabung für Knoten und Access-Knoten gibt
+* es eine Handhabung für LN-EIGENE, LN-FREMDE und EXTERNE Verlinkungen in den Optionen gibt
+* es eine Logik für Metadaten gibt
 
-**KNOTEN**
+## Konzept eines Textknotens (erste Notizen)
 
 * TEXT: 2 bis 3500 Wörter zzg. Semantik, Silbentrennung und Lautschrift.
 * ACCESS: Yes –> THEMENFELD eingeben | No -> Es kann kein THEMENFELD zugeordnet werden
