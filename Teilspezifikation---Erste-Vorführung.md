@@ -1,22 +1,40 @@
-Diese Teilspezifikation beschreibt, was geschehen sein muss, um den Meilenstein 1 - Erste Vorführbarkeit abzuschließen.
+Diese Teilspezifikation beschreibt, was geschehen sein muss, um den [Meilenstein 1 - Erste Vorführbarkeit](https://github.com/typearea/dembelo/milestones/MS%201%20-%20Erste%20Vorf%C3%BChrbarkeit) abzuschließen.
+
+Mit dem Abschluss von MS 1 ist auch Version 1 der Software abgeschlossen.
+
+##Funktionsweise des Systems (Konzeption)
 
 1. Es gibt ein Konzept der Datenhaltung
-3. Es gibt ein Konzept für leseoptimierte Textanzeige
-2. Die Startseite ist gestaltet und klickbar
-4. Der Text wird bestmöglich angezeigt, ohne Silbentrennung oder Auszeichnungen
-5. Es gibt ein Konzept für die Silbentrennung
-6. Es gibt eine Registrierung und einen Login
-7. Es gibt eine Nutzerverwaltung für Leser und Lizenznehmer
-8. Es gibt ein Konzept für Metadaten
-8. Es gibt eine Anzeige der hinterlegten Metadaten
-9. Es gibt ein Konzept für die Kopplung
-10. Es gibt eine klickbare Ansicht für die Kopplung
-11. Es gibt eine simulierte Bezahlhürde mit Ja/Nein-Abfrage
+2. Es gibt ein Konzept für Textknoten
+3. Es gibt ein Konzept für Metadaten
+4. Es gibt ein Konzept für die Kopplung der Textknoten 
+5. Es gibt ein Konzept für den Textimport
+6. Es gibt ein Konzept für die Nutzerverwaltung
+7. Es gibt ein Konzept des Backends
 
-## Konzeption
-* [[Datenhaltung]]
-* [[Optimale Lesbarkeit]]
-* [[Semantische Auszeichnung]]
+##Darstellung 
+
+1. Die Startseite ist gestaltet und klickbar
+2. Reiner Text wird bestmöglich angezeigt
+3. Die Zahlungshürde ist gestaltet und getextet
+4. Der Kopplungsbereich ist gestaltet
+5. Login und Registrierung ist gestaltet
+6. Metadatenausgabe ist gestaltet
+7. Der Ansichtsdummy des Lesezeichens ist gestaltet
+
+##Funktionalität
+
+1. Ein Leser kann sich registrieren, einloggen und ausloggen
+2. Ein Leser kann ein Themenfeld anklicken und wird durch einen Zufallsgenerator zu einem Zugangsknoten geleitet.
+3. Über die Kopplung gelangt ein Leser über die Zahlungshürde zu einem weiteren Textknoten
+4. Die Zahlungshürde fragt die Zahlungsbereitschaft ab: Ja/Nein und verhält sich entsprechend
+5. Der Leser kann zum vorangegangenen Textknoten zurückkehren, oder einen anderen Zufallstextknoten aufrufen
+6. Der Lizenznehmer kann twine-Dateien hochladen und aktualisieren
+7. Twinedateien werden auf Verlinkungsebene validiert und nicht valide Textknoten werden ausgegeben.
+
+## Konzept und Diskussionen
+* [[Datenhaltung]] – Enthält Konzept für Textknoten, Metadaten und Verlinkung
+* [[Optimale Lesbarkeit]] – Enthält Gestaltungskonzept für Startseite und Textansich
 
 ## Bedingungen
 
