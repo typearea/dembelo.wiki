@@ -3,14 +3,48 @@
 * [[Optimale Lesbarkeit]]
 * [[Semantische Auszeichnung]]
 
+## Bedingungen
+
+### Fürs Frontend
+
+* Die Startseite ist ansprechend gestaltet und im Browser wie auch auf Mobilgeräten getestet und lauffähig 
+* Die Textansicht ist leseoptimiert und ansprechend gestaltet 
+* Man kann sich Registrieren, einloggen und ausloggen
+* Der Login wird bei erster Zahlung eingefordert
+* Die Optionen sind Vorhanden und verlinkt
+* Bei Auswahl einer Option wird eine simulierte Bezahlhürde ausgelöst
+
+
+### Fürs Backend
+* Es ist ein TEST_LN mit einem TEST_BENUTZER angelegt
+* Es gibt ein Backend in das der TEST_BENUTZER eine TEST_DATEI im Twine-Format hochladen und aktualisieren kann.
+* Es gibt eine Validierung der Vernetzung und eine Handhabung nicht valider Knoten
+* Es gibt LN-EIGENE, LN-FREMDE und EXTERNE Verlinkungen, die über Twine gepflegt werden können und valide sind.
+
+### Datenhaltung
+* Es gibt eine Handhabung für Knoten und Access-Knoten
+* Es gibt eine Handhabung für LN-EIGENE, LN-FREMDE und EXTERNE Verlinkungen in den Optionen
+* Es gibt eine Handhabung für Metadaten
+* Es gibt eine Benutzerverwaltung für Leser und Lizensnehmer
+
+## Begriffsbildung
+
+Um Dembelo von der klassischen Literaturwissenschaft und Inhaltsproduktion abzugrenzen, sind Begriffe wie Text, Geschichte oder gar Buch zu vermeiden. Stattdessen sollen folgende Begriffe geprägt werden.
+
+* **KNOTEN / NODE** – Bei einem Knoten handelt es sich um eine Texteinheit von mindestens 2 und maximal 3500 Wörtern, die mit mindestens 2 maximal 8 anderen Knoten verbunden ist.
+* **ZUGANGSKNOTEN / ACCESS-NODE** – Ist ein Knoten, der bei der Anwahl eines Themenfelds bei der Zufälligen Textauswahl berücksichtigt wird und einem Themenfeld zugeordnet ist.
+* **KOPPLUNG / HITCH** – Ist die Verbindung zwischen zwei Knoten
+* *Wird fortgesetzt*
+
 ## Datenhaltung
 
-Zu hinterlegen ist ein Text mit zwei bis 3500 Wörtern Inhalt in geeigneter XML Struktur, vergleiche hierzu [[Semantische Auszeichnung]].
+Zu hinterlegen ist ein Text mit 2 bis 3500 Wörtern Inhalt in geeigneter XML Struktur, vergleiche hierzu [[Semantische Auszeichnung]].
 
-Diesem Text sollen zwei Items zugeordnet sein, die aus einem "Namen" und einem "Inhalt" bestehen. 
+Diesem Text sollen drei Items zugeordnet sein, die aus einem "Namen" und einem "Inhalt" bestehen. 
 
-* **Zuordnung:** Das Themenfeld zu dem der Text gehört. Hier: "Lorem"
 * **Gattung:** Nur Binär, entweder "Einstieg" oder "Vertiefung"
+* **Themenfeld:** Jedem Textknoten der Gattung: Einstieg wird ein Themenfeld zugeordnet. Hier: "Vorführung"
+* **Zuordnung:** Jedem Textknoten KANN eine "Geschichte" zugeordnet werden. Hier: "Lorem"
 
 ## Darstellung Frontend
 Benötigt werden folgende Darstellungselemente, hier verlinkt mit den Mockups aus der Dropbox.
