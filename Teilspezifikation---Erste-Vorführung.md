@@ -1,5 +1,20 @@
-## Konzeption
+Diese Teilspezifikation beschreibt, was geschehen sein muss, um den Meilenstein 1 - Erste Vorführbarkeit abzuschließen.
 
+1. Es gibt ein Konzept der Datenhaltung
+2. Die Startseite ist gestaltet und klickbar
+3. Es gibt ein Konzept für leseoptimierte Textanzeige
+4. Der Text wird bestmöglich angezeigt, ohne Silbentrennung oder Auszeichnungen
+5. Es gibt ein Konzept für die Silbentrennung
+6. Es gibt eine Registrierung und einen Login
+7. Es gibt eine Nutzerverwaltung für Leser und Lizenznehmer
+8. Es gibt ein Konzept für Metadaten
+8. Es gibt eine Anzeige der hinterlegten Metadaten
+9. Es gibt ein Konzept für die Kopplung
+10. Es gibt eine klickbare Ansicht für die Kopplung
+11. Es gibt eine simulierte Bezahlhürde mit Ja/Nein-Abfrage
+
+## Konzeption
+* [[Datenhaltung]]
 * [[Optimale Lesbarkeit]]
 * [[Semantische Auszeichnung]]
 
