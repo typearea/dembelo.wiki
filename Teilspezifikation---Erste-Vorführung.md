@@ -44,7 +44,7 @@ Mit dem Abschluss von MS 1 ist auch Version 1 der Software abgeschlossen.
 5. Kopplungen sind nur innerhalb der twine-Datei möglich, Endknoten werden als nicht valide angezeigt
 
 ## Konzepte und Diskussionen
-* [[Datenhaltung]] – Enthält Konzept für Textknoten, Metadaten und Verlinkung
+* [[Konzeption Datenhaltung]] – Enthält Konzept für Textknoten, Metadaten und Verlinkung
 * [[Optimale Lesbarkeit]] – Enthält Gestaltungskonzept für Startseite und Textansicht
 * [[Nutzerverwaltung]]
 * [[Workflows]]
