@@ -35,3 +35,9 @@ Siehe [[Datenbank]].
 
 ## Zusätzliche Hilfsprogramme
 Gibt es bevorzugte Programmiersprachen/Technologien, die bei denjenigen Hilfsprogrammen zum Einsatz kommen sollen, welche den Online-Betrieb unterstützen? C++ + Qt?
+
+## Anforderungen an Webserver
+* Shell-Zugriff
+* PHP
+* MongoDB
+* Apache oder nginx
