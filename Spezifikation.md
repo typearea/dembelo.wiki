@@ -73,17 +73,22 @@ Im ersten Schritt soll Dembelo zukünftigen Mitwirkenden und Investoren vorführ
 * die dafür geeigneten technischen Mittel gewählt und implementiert sind
 * die Darstellung publikumstauglich umgesetzt ist
 * die Nutzerlast getestet ist
+* der Import von Inhalten aus [Twine](http://twinery.org/) möglich ist
 
 ### RL2 - Erste Veröffentlichung
-Im zweiten Schritt soll Dembelo als Veröffentlichungsplattform für einen einzigen realen Entscheidungsroman dienen. Hierfür wird ein Import aus [Twine](http://twinery.org/) benötigt, Silbentrennung und die dafür benötigte Anpassung der Darstellung und die Realisierung einer Bezahlhürde über PayPal.
+Im zweiten Schritt soll Dembelo als Veröffentlichungsplattform für einen realen Text dienen. Hierfür wird der endgültige Funktionsumgang in der Darstellung benötigt, eine mit Sozialen Netzwerken Cooperierende Benutzerverwaltung, Zahlungsmodalitäten für Abo, Prepaid und Laterpay, sowie fortgeschrittene Funktionen beim Import und der Inhaltsverwaltung. Es muss ein Konzept und eine rudimentäre Realisierung des Vorfinanzierungsmodells vorliegen.
 
-Die [[Teilspezifikation - Erste Veröffentlichung]] ist abhängig von einer rechtlichen und wirtschaftlichen Positionierung des Systems die erst nach dem Erreichen von Version 1 möglich ist.
+Vergleiche hierfür [[Teilspezifikation Funktionsumfang Version 2]]
 
-### RL3 - Statistische Erfassung der Leserbewegungen
-Die Lesepfade, wie auch die Bewegungen der Nutzer im System müssen geloggt und aufgearbeitet werden. Alternativ zur Zahlungshürde müssen Umfragen geschaltet werden können. 
-Darüber hinaus muss ein Konzept für die Vorfinanzierung noch nicht erstellter Texte erstellt und realisiert werden.
+#### Version 2 ist erreicht, wenn ...
 
-### RL4 - Aufstellung eines Redaktionssystems
-Für die Lizenznehmer von Dembelo muss ein Redaktionssystem aufgestellt werden, das Importe aus Twine, LibreOffice sowie über eine Markdown Oberfläche ermöglicht und die Pflege der Verknüpfungen erlaubt. Außerdem muss ein Algorithmus aufgestellt werden, der Verknüpfungen zwischen den einzelnen Lizenznehmern generiert.
+* man Texte eingeben und editieren kann
+* man sich über übliche Wege registrieren und einloggen kann
+* man Zahlungsdaten eingeben kann und einen Kauf tätigen
+* man angebotene Textknoten durch eine freie Spende unterstützen kann
+* der Text leseoptimiert auf allen gängigen Geräten angezeigt wird
 
-Wird fortgesetzt ...
+### RL3 - Statistische Erfassung der Leserbewegungen und Qualitätsmanagement
+Die Lesepfade, wie auch die Bewegungen der Nutzer im System müssen geloggt und aufgearbeitet werden. Die Texte müssen semantisch aufgearbeitet sein und gegen eine DTD validiert werden. Die Texte müssen in ihrer formalen Richtigkeit validiert werden können und potenzielle Verbindungen zwischen Texte müssen automatisch ausgegeben werden können.
+
+Wird fortgesetzt
