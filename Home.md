@@ -3,9 +3,6 @@ Willkommen zur Dokumentationsübersicht
 [Installation](https://github.com/typearea/dembelo/blob/master/INSTALL.md)
 
 [[Spezifikation]]
-* [[Workflows-(Draft)]]
-
-[[Offene Themen]]
 
 [[Entwicklung]]
 
@@ -19,3 +16,4 @@ Willkommen zur Dokumentationsübersicht
 * [[Konzeption Nutzerverwaltung]]
 * [[Konzeption Workflows]]
 * [[Monetarisierung]]
+* [[Offene Themen]]
