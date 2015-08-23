@@ -56,11 +56,11 @@ Um Dembelo von der klassischen Literaturwissenschaft und Inhaltsproduktion abzug
 ### Ausgangssituation  
 Unter https://github.com/typearea/dembelo wurde ein Repository angelegt, das plattformunabhängig (Windows, Linux und Mac) eine über Vagrant installierbare Version der technischen Basis ermöglicht, um die Entwicklung fortzuführen. Beispielhaft sind bereits zwei Ansichten – Hauptseite und Textanzeige – integriert. 
 
-Der Code steht unter GPL und ist öffentlich verfügbar.
+Der Code steht unter AGPL und ist öffentlich verfügbar.
 
 Enthalten ist ein Webserver, MVC-Framework, diverse Entwicklertools sowie ein Konfigurationsmanagement. Dadurch hat jeder Entwickler dieselbe Konfiguration und Abhängigkeiten müssen nicht mehr bedacht werden.
 
-Die Installation erfolgt anhand der readme.nd die dem Repositoty beiliegt.
+Die Installation erfolgt anhand der [INSTALL.md](https://github.com/typearea/dembelo/blob/master/INSTALL.md) die dem Repository beiliegt.
 
 ### RL1 - Erste Vorführbarkeit
 Im ersten Schritt soll Dembelo zukünftigen Mitwirkenden und Investoren vorführbar gemacht werden. Hierfür wird eine Umfassende Konzeption, Grundfunktionalität in der Datenhaltung und Darstellung, Nutzerverwaltung und Login, sowie die Simulation einer Zahlungshürde benötigt.
