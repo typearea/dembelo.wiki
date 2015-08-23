@@ -8,3 +8,4 @@ Als erstes ist es am einfachste die Textknoten unter Twine anzuordnen und dann z
 * Erstmal wird es keine Möglichkeit geben, vorhandene Textknoten zu aktualisieren
 * Die Verknüpfungen zwischen den Textknoten müssen vom Datenbankkonzept her geregelt sein.
 * Repo ist https://bitbucket.org/klembot/twinejs
+* Die importierten Texte sollten bereits im Frontend einsehbar sein.
