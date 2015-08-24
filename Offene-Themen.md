@@ -1,14 +1,6 @@
 ## Wo und wie Infolinks/Daten unterbringen?
 
-in einem Footer-Menü?
-
-    * Impressum
-    * github
-    * Blog
-    * Partnerprojekte: Orbanism, typearea.de, etc.
-    * Hilfe/Support
-    * Kontakt
-    * Preismodell
+Siehe [[Startseite]]
 
 ## Mehrsprachigkeit
 Die Strings der GUI können problemfrei über den Symfony-Translation-Manager übersetzt werden.
