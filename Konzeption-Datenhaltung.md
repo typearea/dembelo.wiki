@@ -9,9 +9,18 @@ Vergleiche: [Datenbank](https://github.com/typearea/dembelo/wiki/Entwicklung#dat
 * es eine Handhabung für LN-EIGENE, LN-FREMDE und EXTERNE Verlinkungen in den Optionen gibt
 * es eine Logik für Metadaten gibt
 
+## Grundlegende Vorgaben
+
+* Ein einmal ins System eingegebener Textknoten kann nicht mehr gelöscht werden
+* Jeder Knoten braucht mindestens ein Elternelement und zwei Kindelemente
+* Als Elternelement kann ein Themenfeld oder ein anderer Textknoten dienen
+* Als Kindelement kann ein Textkonten des Lizenznehmers (LN-EIGEN), ein Textknoten eines anderen Lizenznehmers (LN-FREMD) oder ein externes Vorfinanzierungsportal (EXTERN) dienen.
+* Eine EXTERNE-Verlinkung muss regelmäßig auf Gültigkeit überprüft werden und nach Frist durch einen Textknoten ersetzt werden.
+* ...
+
 ## Konzept eines Textknotens (erste Notizen)
 
-* TEXT: 2 bis 3500 Wörter zzg. Semantik, Silbentrennung und Lautschrift.
+* TEXT: 100 bis 3500 Wörter zzg. Semantik, Silbentrennung und Lautschrift.
 * ACCESS: Yes –> THEMENFELD eingeben | No -> Es kann kein THEMENFELD zugeordnet werden
 * LIZENSNEHMER
 * ARTDIRECTOR (Optional)
