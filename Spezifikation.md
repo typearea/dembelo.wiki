@@ -65,7 +65,7 @@ Die Installation erfolgt anhand der [INSTALL.md](https://github.com/typearea/dem
 ### RL1 - Erste Vorführbarkeit
 Im ersten Schritt soll Dembelo zukünftigen Mitwirkenden und Investoren vorführbar gemacht werden. Hierfür wird eine Umfassende Konzeption, Grundfunktionalität in der Datenhaltung und Darstellung, Nutzerverwaltung und Login, sowie die Simulation einer Zahlungshürde benötigt.
 
-[[Teilspezifikation - Erste Vorführung]]
+[[Version 1: Erste Vorführung]]
 
 #### Version 1 ist erreicht, wenn ...
 
@@ -74,11 +74,13 @@ Im ersten Schritt soll Dembelo zukünftigen Mitwirkenden und Investoren vorführ
 * die Darstellung publikumstauglich umgesetzt ist
 * die Nutzerlast getestet ist
 * der Import von Inhalten aus [Twine](http://twinery.org/) möglich ist
+* die Textknoten in der Datenbank abgelegt und wieder ausgelesen werden können
+* der [Leseprozess](https://github.com/typearea/dembelo/wiki/Konzeption-Workflows#leseprozess) realisiert ist.
 
 ### RL2 - Erste Veröffentlichung
 Im zweiten Schritt soll Dembelo als Veröffentlichungsplattform für einen realen Text dienen. Hierfür wird der endgültige Funktionsumgang in der Darstellung benötigt, eine mit Sozialen Netzwerken Cooperierende Benutzerverwaltung, Zahlungsmodalitäten für Abo, Prepaid und Laterpay, sowie fortgeschrittene Funktionen beim Import und der Inhaltsverwaltung. Es muss ein Konzept und eine rudimentäre Realisierung des Vorfinanzierungsmodells vorliegen.
 
-Vergleiche hierfür [[Teilspezifikation Funktionsumfang Version 2]]
+Vergleiche hierfür [[Version 2: Funktionsausbau]]
 
 #### Version 2 ist erreicht, wenn ...
 
