@@ -9,3 +9,14 @@
 ## Werbeanzeige
 
 ## Submenü
+
+Potenzielle Inhalte
+
+    * Impressum
+    * github
+    * Blog
+    * Partnerprojekte: Orbanism, typearea.de, etc.
+    * Hilfe/Support
+    * Kontakt
+    * Preismodell
+
