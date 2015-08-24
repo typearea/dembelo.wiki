@@ -1,14 +1,21 @@
 Willkommen zur Dokumentationsübersicht
 
-[Installation](https://github.com/typearea/dembelo/blob/master/INSTALL.md)
+Jeder interessierte Entwickler und Designer ist herzlich eingeladen mitzumischen und mitzuschreiben, eine erste Übersicht findet ihr in der [[Spezifikation]], die Details in den Teilspezifikationen
 
-[[Spezifikation]]
+* [[Version 1: Erste Vorführung]]
+* [[Version 2: Funktionsausbau]]
 
-[[Entwicklung]]
+Technische Informationen gibt es unter:
 
+* [[Entwicklung]]
+* [Installation](https://github.com/typearea/dembelo/blob/master/INSTALL.md)
+
+Um über die Aktualisierungen im Wiki auf dem laufenden zu bleiben gibt es einen
 [Feed für Änderungen im Wiki](https://github.com/typearea/dembelo/wiki.atom)
 
 ## Konzeptionsthemen
+
+Alle interessierten sind eingeladen in denn Konzeptionsthemen mitzuschreiben.
 
 * [[Konzeption Datenhaltung]]
 * [[Konzeption Datenimport]]
