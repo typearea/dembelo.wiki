@@ -28,7 +28,11 @@ Mittels CodeSniffer kann der Quellcode nach Formatierungsschwächen durchsucht w
 ## UnitTests
 Die vorhandenen Unittests können mit PHPUnit aufgerufen werden:
 
-`vagrant/www $ vendor/phpunit/phpunit/phpunit -c app`
+`vagrant@precise64:/vagrant/www$ ./vendor/phpunit/phpunit/phpunit -c app`
+
+Die Code Coverage kann wie folgt ermittelt werden:
+
+`vagrant@precise64:/vagrant/www$ ./vendor/phpunit/phpunit/phpunit -c app/ --coverage-text`
 
 ## Datenbank
 Siehe [[Datenbank]].
