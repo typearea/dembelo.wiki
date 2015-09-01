@@ -51,3 +51,7 @@ Die Abläufe sind für die Endversion konzipiert, Funktionen die erst später um
 * *Wechselt der Leser zur Startseite, wird er wie ein Leser mit* Ungerichtetem Leseeinstieg *behandelt*
 * Gehört der Textknoten zu einer Story, wird über dem Text ein Hinweis angezeigt, dass der gewählte Text kein Einstiegsknoten ist und wahrscheinlich Vorwissen erfordert. Über die Skip-Funktion kann der Leser zum ACCESS-Knoten der der Story wechseln und wird dort wie ein Leser mit Gerichtetem Leseeinstieg behandelt.
 
+## Vorfinanzierung allgemein
+
+* Die Option auf einen Textknoten wird als Textknoten mit dem Item OPTION angelegt.
+* Sie enthält den Optionstext, einen Teaser und einen Erfolgsbetrag
