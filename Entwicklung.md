@@ -6,7 +6,7 @@
 * Twig (1.19.0)
 * MongoDB
 * Entwicklungswerkzeuge
- * PHPUnit (4.4.5)
+ * PHPUnit (4.8.6)
  * CodeSniffer (2.3.3)
  * xdebug
  * Composer (1.0-dev)
@@ -15,6 +15,7 @@
  * Puppet
  * Ubuntu
  * nginx
+* Webix
 
 ## Build Server
 Dembelo nutzt [Travis](https://travis-ci.org/typearea/dembelo) als Build-Server. Dort werden die Composer-Abhängigkeiten installiert und die Unittests aufgerufen. Getestet wird derzeit mit PHP 5.4 und PHP 5.5. HHVM schlug fehl, wird aber auch nicht als relevant eingestuft. PHP 5.6 und PHP 7 wird ebenso wie phpcs noch hinzugefügt.
