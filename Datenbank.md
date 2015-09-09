@@ -6,6 +6,7 @@ Wir nutzen die NoSQL-Datenbank MongoDB mit ungefähr folgenden Collections und F
  * email (String)
  * password (String)
  * roles (Collection)
+ * licenseeId (ObjectId) [nur für User der Rolle "Lizenznehmer"]
  * created (tbd)
  * active (tbd)
 
@@ -32,6 +33,11 @@ Wir nutzen die NoSQL-Datenbank MongoDB mit ungefähr folgenden Collections und F
  * id (Id)
  * name (String)
  * status (Int): (inactive|active)
+
+## licensee (Lizenznehmer)
+* Felder
+ * id (Id)
+ * name (String)
 
 ## author
 * Felder
