@@ -36,11 +36,11 @@ Dabei sollen die Qualitätsmaßstäbe und Ideale des klassischen Verlagswesens e
 Um Dembelo von der klassischen Literaturwissenschaft und Inhaltsproduktion abzugrenzen, sind Begriffe wie Text, Geschichte oder gar Buch zu vermeiden. Stattdessen sollen folgende Begriffe geprägt werden.
 
 * **TEXTKNOTEN / TEXT NODE** – Bei einem Knoten handelt es sich um eine Texteinheit von mindestens 2 und maximal 3500 Wörtern, die mit mindestens 2 maximal 8 anderen Knoten verbunden ist.
-* **ZUGANGSKNOTEN / ACCESS NODE** – Ist ein Knoten, der bei der Anwahl eines Themenfelds bei der Zufälligen Textauswahl berücksichtigt wird und einem Themenfeld zugeordnet ist.
-* **KOPPLUNG / HITCH** – Ist die Verbindung zwischen zwei Knoten
+* **ZUGANGSKNOTEN / ACCESS NODE** – Ist ein Knoten, der bei der Anwahl eines Themenfelds bei der zufälligen Textauswahl berücksichtigt wird und einem Themenfeld zugeordnet ist. **Ist dieser Begriff identisch mit einem INTRODUCTION-Node?**
+* **KOPPLUNG / HITCH** – Ist die Verbindung zwischen zwei Knoten. **Welche Funktion erfüllt die Kopplung? Wenn sie nur zwei Knoten verbindet, braucht dafür kein feststehender Begriff definiert werden, um von dem allgemeinen, abstrakten Konzept der Verbindung/Kopplung von zwei Elementen zu unterscheiden.**
 * **THEMENFELD / TOPIC** – Abstrakte Gruppierung von Stories. Beispiel: Krimi, Fantasy.
 * **STORY** – Dient der konkreten Gruppierung von Textknoten-Ketten. Die verschiedenen Textknoten-Ketten haben inhaltlich und/oder thematisch etwas gemeinsam und werden deshalb unter der Story gruppiert, Überschneidungen mit anderen Stories oder gar Themenfeldern gibt es jedoch nicht. Beispiel: Eine Story gruppiert sämtliche Fälle (Textknoten-Ketten) eines Krimi-Detektivs oder verschiedene Episoden (Textknoten-Ketten) einer Fantasy-Geschichte, die nicht sämtlich miteinander verbunden sind, sondern sich hinreichend voneinander abgrenzen lassen (durch den zeitlichen Verlauf beispielsweise).
-* ** LIZENZNEHMER / LICENSEE ** - buchhalterische Einheit mehrerer zusammengehöriger Benutzer
+* **LIZENZNEHMER / LICENSEE** - buchhalterische Einheit mehrerer zusammengehöriger Benutzer
 * *Wird fortgesetzt*
 
 
