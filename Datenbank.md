@@ -21,7 +21,7 @@ Wir nutzen die NoSQL-Datenbank MongoDB mit ungefähr folgenden Collections und F
  * type (Int): (introduction|deepening)
  * status (Int): (inactive|active)
 
-## story
+## story (tbd)
 * Felder
  * id (Id)
  * name (String)
@@ -39,13 +39,7 @@ Wir nutzen die NoSQL-Datenbank MongoDB mit ungefähr folgenden Collections und F
  * id (Id)
  * name (String)
 
-## author
-* Felder
- * id (Id)
- * name (String)
- * status (Int): (inactive|active)
-
-## readpath
+## readpath (tbd)
 * Felder
  * id
  * user_id
