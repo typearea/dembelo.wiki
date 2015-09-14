@@ -50,4 +50,8 @@ Dabei müssen folgende Verhaltensweisen berücksichtigt werden:
 * Leere Absätze zulassen, ja oder nein?
 * Summierung leerer Absätze erlauben, ja oder nein?
 
+### Barrierefreiheit
+Der Text soll barrierefrei codiert sein, um von Hilfsmitteln wie Vorlesesoftware optimal wiedergegeben werden zu können.
+
+
 Bitte ergänzen und vervollständigen!
