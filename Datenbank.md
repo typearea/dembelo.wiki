@@ -1,5 +1,7 @@
 Wir nutzen die NoSQL-Datenbank MongoDB mit ungefähr folgenden Collections und Feldern
 
+Mit _(tbd)_ gekennzeichnete Felder und Collection müssen noch implementiert werden.
+
 ## user
 * Felder:
  * id (Id)
@@ -20,7 +22,7 @@ Wir nutzen die NoSQL-Datenbank MongoDB mit ungefähr folgenden Collections und F
  * story_id (ObjectId)
  * type (Int): (introduction|deepening)
  * status (Int): (inactive|active)
- * hitches (Collection): [{descr: "foobar", textnodeId: "123h23"}, ...]
+ * hitches (Collection): [{descr: "foobar", textnodeId: "123h23"}, ...] (tbd)
 
 ## story (tbd)
 * Felder
