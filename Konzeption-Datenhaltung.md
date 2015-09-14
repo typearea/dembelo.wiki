@@ -4,9 +4,9 @@
 
 Vergleiche: [Datenbank](https://github.com/typearea/dembelo/wiki/Entwicklung#datenbank)
 
-## Die Konzeption ist abgeschlossen wenn ...
+## Die Konzeption ist abgeschlossen, wenn ...
 * es eine Handhabung für Knoten und Access-Knoten gibt
-* es eine Handhabung für LN-EIGENE, LN-FREMDE und EXTERNE Verlinkungen in den Optionen gibt
+* es eine Handhabung für LN-EIGENE, LN-FREMDE und EXTERNE Kopplungen gibt
 * es eine Logik für Metadaten gibt
 
 ## Grundlegende Vorgaben
