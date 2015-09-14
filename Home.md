@@ -24,3 +24,4 @@ Alle interessierten sind eingeladen in denn Konzeptionsthemen mitzuschreiben.
 * [[Konzeption Workflows]]
 * [[Monetarisierung]]
 * [[Offene Themen]]
+* [[Konzeption Bezahlhürde]]
