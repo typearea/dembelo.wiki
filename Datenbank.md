@@ -20,6 +20,7 @@ Wir nutzen die NoSQL-Datenbank MongoDB mit ungefähr folgenden Collections und F
  * story_id (ObjectId)
  * type (Int): (introduction|deepening)
  * status (Int): (inactive|active)
+ * hitches (Collection): [{descr: "foobar", textnodeId: "123h23"}, ...]
 
 ## story (tbd)
 * Felder
