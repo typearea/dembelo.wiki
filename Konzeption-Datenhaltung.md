@@ -21,20 +21,36 @@ Vergleiche: [Datenbank](https://github.com/typearea/dembelo/wiki/Entwicklung#dat
 ## Konzept eines Textknotens (erste Notizen)
 
 * TEXT: 100 bis 3500 Wörter zzg. Semantik, Silbentrennung und Lautschrift.
-* ACCESS: Yes –> THEMENFELD eingeben | No -> Es kann kein THEMENFELD zugeordnet werden
-* LIZENSNEHMER
-* ARTDIRECTOR (Optional)
-* AUTOR (Optional) – Hauptsächlich für Kurztexte, die Inhaltlich einem Knoten entsprechen.
+* ACCESS: objectId (Themenfeld-ID, für das der Text ein Einstiegsknoten ist)
+* LICENSEE/LIZENZNEHMER: objectId
+* KOPPLUNGEN: Collection (Liste von Kindknoten-Beschreibungstext-Paaren)
+* STATUS: integer (freigeschaltet, finanziert, etc.)
+* METADATA: Collection
+ * ARTDIRECTOR (optional)
+ * AUTHOR (optional) – Hauptsächlich für Kurztexte, die Inhaltlich einem Knoten entsprechen.
+ * ...
 
 **Zu bedenken**
 
 * Es gibt in der Regel keinen Autor – Die meisten Texte entstehen kooperativ, sie werden eher durch einen Artdirector repräsentiert, als durch die ausführenden Schreiber, die sich gegenseitig mehrmals überarbeiten werden und auf die Zuarbeit von Hilfskräften aus der Recherche zugreifen.
 
-##Metadaten (erste Notizen)
+## Evolution eines Textknotens
+### Import einer Twine-Datei
+Es gibt unterschiedliche Typen von Textknoten:
+1. fertige ACCESS-Knoten
+2. fertige Textknoten
+3. Optionen auf Textknoten
 
-Einem Textknoten sollen Items zugeordnet sein, die aus einem "Namen" und einem "Inhalt" bestehen. 
+Die Optionen sind noch nicht zugänglich, sondern hinter einer Bezahlhürde. Dazu hängen am Knoten Informationen zum Höhe des zu erbringenden Betrages und des Zeitraumes, in dem dieser Betrag zusammen kommen muss.
 
-**Items**
-* **ACCESS** Nur Binär, Ja|Nein Vergleiche Issue #66
-* **Themenfeld:** Jedem Einstiegsknoten wird ein Themenfeld zugeordnet.
-* **Zuordnung:** Jedem Textknoten KANN eine "Geschichte" zugeordnet werden. 
+### gescheiterte Finanzierung einer Option
+Nach Ablauf des Zeitrahmens fällt der Textknoten in einen bestimmten Status, der ihn als beendet kennzeichnet.
+
+### erfolgreiche Finanzierung einer Option
+Der Textknoten bekommt einen dementsprechenden Status, der dem Lizenznehmer mitteilt, dass der Textknoten zu schreiben ist.
+
+### Re-Import der Twine-Datei
+Wenn der Lizenznehmer weitere Textknoten fertig gestellt hat, kann er die Twine-Datei erneut importieren, damit die neuen Inhalte ins System kommen. Dadurch können Textknoten den Status von "erfolgreiche Finanzierung" auf "fertiger Textknoten" wechseln.
+
+#### Betastatus eines Textknotens
+Optional kann der Lizenznehmer einen neuen Textknoten als "beta" markieren, um ihn nur bestimmten Testlesern zur Verfügung zu stellen.
