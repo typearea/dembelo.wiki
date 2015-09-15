@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 Diese Teilspezifikation beschreibt, was geschehen sein muss, um den Meilenstein [v1.0.0 - Buchmessenversion](https://github.com/typearea/dembelo/milestones/v1.0.0%20-%20Buchmessenversion) abzuschließen.
 
 ##Bedingungen
