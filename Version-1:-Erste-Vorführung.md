@@ -69,7 +69,7 @@ Auf der Startseite befinden sich drei Knöpfe über die selbe Breite wie das The
 
 Das **Themenfeld** ist in 10 Bereiche aufgeteilt. 
 * Feld 1 ist ein Slider, dem drei Grafiken hinterlegt sind. Die Anzahl der Grafiken wird durch Punkte zentriert am unteren Rand der Fläche angezeigt Beim Anklicken wechselt die Grafik. Keine weitere Funktion. (Issue #26)
-* Feld 2 ist mit einer farbigen Grafik hinterlegt und enthält den Text "Lorem", beim anklicken wird ein zufälliger Text mit der Zuordnung "Lorem" und "Einstieg" aufgerufen. (issue #23)
+* Feld 2 ist mit einer farbigen Grafik hinterlegt und enthält den Text "Lorem", beim anklicken wird ein zufälliger Text mit der Zuordnung "Lorem" und "Einstieg" aufgerufen. Dabei soll die URL ``/topic/<topic_id>`` aufgerufen werden, deren Controller Action dann nach ``/text/<textnode_id>`` für einen beliebigen Textknoten mit der Eigenschaft ``ACCESS = true && topic_id = <topic_id>`` weiterleitet. (issue #23)
 * Feld 3 bis 9 mit einer ausgegrauten Grafik hinterlegt und ohne Funktion. (issue #23)
 * Feld 10 enthält eine Werbegrafik, die beim Anklicken auf den Dembelo Github führt. (Issue #27)
 
@@ -102,10 +102,10 @@ In einem DIV wird der Lizenznehmer, ggf. Story, Autor, Artdirektor angezeigt. Da
 
 ![Kopplung](http://www.typearea.de/wp-content/gallery/dembelo/Mockup_RL1_Optionen-15.png)
 
-Angezeigt werden sollen drei gleichberechtigte Optionen. Der ihnen hinterlegte Link/die hinterlegte URL sollen nicht bei Mousover oder durch Browserfunktionen einsichtig sein. Genauso darf die hinterlegte URL nicht aus dem Quellcode ausgelesen werden können.  (Issue #34)
+Angezeigt werden sollen drei gleichberechtigte Optionen. Der ihnen hinterlegte Link/die hinterlegte URL sollen nicht bei Mousover oder durch Browserfunktionen einsichtig sein. Genauso darf die hinterlegte URL nicht aus dem Quellcode ausgelesen werden können: ``/text/<parent textnodeId>/option/<hitchId>``  (Issue #34)
 
 Vor die Optionen wird ein Dummytext als Zahlungspflichthinweis gesetzt. (Issue #54)
 
 Nach dem Anklicken einer Option wird ein Popup/DIV angezeigt, mit dem Hinweis, das hier eine Bezahlhürde liegen würde und der Frage ob man bereit wäre 10 ct zu bezahlen mit einer "Ja/Nein" Option. Diese Ansicht ist eine Demo-Funktion und soll im Endprodukt nicht erhalten bleiben. (Issue #54)
 
-Betätigt man "Ja" springt man in den entsprechenden Text, betätigt man "nein" landet man wieder im Ursprungstext. (Issue #54)
+Betätigt man "Ja" springt man in den entsprechenden Text (``/text/<child textnodeId>``), betätigt man "nein" landet man wieder im Ursprungstext (``/text/<parent textnodeId>``). (Issue #54)
