@@ -11,6 +11,7 @@ Mit _(tbd)_ gekennzeichnete Felder und Collection müssen noch implementiert wer
  * licenseeId (ObjectId) [nur für User der Rolle "Lizenznehmer"]
  * created (tbd)
  * active (tbd)
+ * bookmarks (Collection): [{topicId: xyz, textnodeId: "123h23"}, ...] (tbd)
 
 ## textnode
 * Felder
