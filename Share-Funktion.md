@@ -1,3 +1,11 @@
+## Contents
+
+- [Reine URL Ausgabe](#reine-url-ausgabe)
+- [Teilen über Twitter](#teilen-ber-twitter)
+- [Teilen über Facebook](#teilen-ber-facebook)
+
+<!-- end toc -->
+
 Aus jedem Textknoten heraus wird die [[URL]] des Textknotens ausgegeben. Folgt man dieser URL von Außen ins System ist der Aufruf des Textes kostenfrei, erfordert weder Anmeldung noch Zahlungsdaten. 
 
 * Handelt es sich um einen ACCESS-Knoten ist der Aufruf eines Alternativen ACCESS-Knotens über die [[Skip-Funktion]] ebenfalls kostenlos.

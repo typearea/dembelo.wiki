@@ -1,3 +1,15 @@
+## Contents
+
+- [Recherchehintergrund](#recherchehintergrund)
+- [Abhängigkeiten von Darstellungsgeräten und HTML-Rendering-Engines](#abhngigkeiten-von-darstellungsgerten-und-htmlrenderingengines)
+- [Inlineelemente im Text](#inlineelemente-im-text)
+- [In der Gestaltung zu optimieren und zu diskutieren](#in-der-gestaltung-zu-optimieren-und-zu-diskutieren)
+    - [Schriftart](#schriftart)
+    - [Absatzkennzeichnung](#absatzkennzeichnung)
+    - [Barrierefreiheit](#barrierefreiheit)
+
+<!-- end toc -->
+
 Der Ansatz besteht darin nicht deskriptiv das zu realisieren, was in vorhandenen Büchern vorkommt, sondern präskriptiv vorzugeben, was in digitaler Form wichtig ist und genutzt werden kann. Dabei soll von literarischen Texten, also narrativer Unterhaltungsliteratur ausgegangen werden und nicht von Fachtexten oder Sachartikeln.
 
 ## Recherchehintergrund

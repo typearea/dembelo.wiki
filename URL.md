@@ -1,3 +1,10 @@
+## Contents
+
+- [Permalink](#permalink)
+- [Ablauf zur Sicherung der URL](#ablauf-zur-sicherung-der-url)
+
+<!-- end toc -->
+
 ## Permalink
 Die Text-URL soll eindeutig aber nicht fortlaufend sein. Damit jeder Nutzer die URL speichern und weitergeben kann, aus ihr aber nicht die verlinkten Texte ableiten. Entsprechend darf die URL nicht von Metadaten abhängig sein, die sich ändern könnten, sondern einzig und alleine vom Text, der ja bis auf geringfügige Änderungen nicht mehr editiert werden kann. (Zitierfähig)
 

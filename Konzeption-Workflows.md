@@ -1,3 +1,13 @@
+## Contents
+
+- [Leseprozess](#leseprozess)
+- [Ungerichteter Leseeinstieg](#ungerichteter-leseeinstieg)
+- [Gerichteter Leseeinstieg über einen ACCESS-Knoten](#gerichteter-leseeinstieg-ber-einen-accessknoten)
+- [Gerichteter Leseeinstieg über einen Knoten ohne ACCESS](#gerichteter-leseeinstieg-ber-einen-knoten-ohne-access)
+- [Vorfinanzierung allgemein](#vorfinanzierung-allgemein)
+
+<!-- end toc -->
+
 **Dies ist ein Konzeptionsartikel, der diskutiert werden kann und soll!**
 
 ***

@@ -1,3 +1,18 @@
+## Contents
+
+- [Einführung und Zielbestimmung ](#einfhrung-und-zielbestimmung)
+    - [Beschreibung des Unternehmens ](#beschreibung-des-unternehmens)
+    - [Beschreibung und Hintergründe der geplanten Softwareentwicklung](#beschreibung-und-hintergrnde-der-geplanten-softwareentwicklung)
+    - [Begriffsbildung](#begriffsbildung)
+    - [Recherchehintergründe](#recherchehintergrnde)
+- [Realisierung](#realisierung)
+    - [Ausgangssituation  ](#ausgangssituation)
+    - [RL1 - Erste Vorführbarkeit](#rl1-erste-vorfhrbarkeit)
+    - [RL2 - Erste Veröffentlichung](#rl2-erste-verffentlichung)
+    - [RL3 - Statistische Erfassung der Leserbewegungen und Qualitätsmanagement](#rl3-statistische-erfassung-der-leserbewegungen-und-qualittsmanagement)
+
+<!-- end toc -->
+
 # Projektbeschreibung
 ## Einführung und Zielbestimmung 
 ### Beschreibung des Unternehmens 

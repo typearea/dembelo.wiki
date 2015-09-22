@@ -1,3 +1,8 @@
+## Contents
+
+
+<!-- end toc -->
+
 **Dies ist ein Konzeptionsartikel, der diskutiert werden kann und soll!**
 
 ***

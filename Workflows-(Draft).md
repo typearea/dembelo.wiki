@@ -1,3 +1,12 @@
+## Contents
+
+- [Benutzergruppe Leser](#benutzergruppe-leser)
+    - [Lesepfadabhängige Optionen](#lesepfadabhngige-optionen)
+    - [Quereinstieg](#quereinstieg)
+- [Benutzergruppe Lizenznehmer](#benutzergruppe-lizenznehmer)
+
+<!-- end toc -->
+
 Derzeit läuft es auf drei Benutzergruppen hinaus:
 
 1. der Leser

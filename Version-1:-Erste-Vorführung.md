@@ -1,3 +1,19 @@
+## Contents
+
+- [edingungen](#edingungen)
+    - [unktionsweise des Systems (Konzeption)](#unktionsweise-des-systems-konzeption)
+    - [arstellung ](#arstellung)
+    - [unktionalität](#unktionalitt)
+    - [orführaufbau](#orfhraufbau)
+- [Design](#design)
+- [Darstellung und Verhalten Frontend](#darstellung-und-verhalten-frontend)
+    - [Startseite](#startseite)
+    - [Textdarstellung](#textdarstellung)
+    - [Metadaten](#metadaten)
+    - [Kopplung](#kopplung)
+
+<!-- end toc -->
+
 Diese Teilspezifikation beschreibt, was geschehen sein muss, um den Meilenstein [v1.0.0 - Buchmessenversion](https://github.com/typearea/dembelo/milestones/v1.0.0%20-%20Buchmessenversion) abzuschließen.
 
 ##Bedingungen

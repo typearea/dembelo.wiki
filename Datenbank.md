@@ -1,3 +1,14 @@
+## Contents
+
+- [user](#user)
+- [textnode](#textnode)
+- [story (tbd)](#story-tbd)
+- [topic (Themenfelder)](#topic-themenfelder)
+- [licensee (Lizenznehmer)](#licensee-lizenznehmer)
+- [readpath (tbd)](#readpath-tbd)
+
+<!-- end toc -->
+
 Wir nutzen die NoSQL-Datenbank MongoDB mit ungefähr folgenden Collections und Feldern
 
 Mit _(tbd)_ gekennzeichnete Felder und Collection müssen noch implementiert werden.
