@@ -1,10 +1,10 @@
 ## Contents
 
-- [edingungen](#edingungen)
-    - [unktionsweise des Systems (Konzeption)](#unktionsweise-des-systems-konzeption)
-    - [arstellung ](#arstellung)
+- [Bedingungen](#bedingungen)
+    - [Funktionsweise des Systems (Konzeption)](#funktionsweise-des-systems-konzeption)
+    - [Darstellung ](#darstellung)
     - [unktionalität](#unktionalitt)
-    - [orführaufbau](#orfhraufbau)
+    - [Vorführaufbau](#vorfhraufbau)
 - [Design](#design)
 - [Darstellung und Verhalten Frontend](#darstellung-und-verhalten-frontend)
     - [Startseite](#startseite)
