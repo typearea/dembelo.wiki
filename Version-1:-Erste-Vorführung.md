@@ -16,8 +16,8 @@
 
 Diese Teilspezifikation beschreibt, was geschehen sein muss, um den Meilenstein [v1.0.0 - Buchmessenversion](https://github.com/typearea/dembelo/milestones/v1.0.0%20-%20Buchmessenversion) abzuschließen.
 
-##Bedingungen
-###Funktionsweise des Systems (Konzeption)
+## Bedingungen
+### Funktionsweise des Systems (Konzeption)
 
 1. Es gibt ein Konzept für Textknoten (siehe [[Konzeption Datenhaltung]]) (Status: fertig)
 2. Es gibt ein Konzept für die Kopplungen von Textknoten unterschiedlicher Lizenznehmer (Issue #91)
@@ -28,7 +28,7 @@ Diese Teilspezifikation beschreibt, was geschehen sein muss, um den Meilenstein 
 7. Es gibt ein Konzept des Backends (Status: fertig)
 8. Die Workflows sind definiert (Siehe [[Konzeption Workflows]])
 
-###Darstellung 
+### Darstellung 
 
 1. Die Startseite ist gestaltet und klickbar
 2. Reiner Text wird bestmöglich angezeigt
@@ -48,7 +48,7 @@ Diese Teilspezifikation beschreibt, was geschehen sein muss, um den Meilenstein 
 6. Der Leser kann zur Startseite zurückkehren (Status: fertig)
 6. Der Lizenznehmer kann twine-Dateien hochladen und aktualisieren (Issue #22)
 
-###Vorführaufbau
+### Vorführaufbau
 Das Dummydaten-Script installiert folgendes: (Issue #94)
 1. Admin-Benutzer
 2. ein aktives Themenfeld
