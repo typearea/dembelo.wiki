@@ -38,7 +38,7 @@ Diese Teilspezifikation beschreibt, was geschehen sein muss, um den Meilenstein 
 6. Metadatenausgabe ist gestaltet (Issue #21)
 7. Der Ansichtsdummy des Lesezeichens ist gestaltet (Issue #26)
 
-###Funktionalität
+### Funktionalität
 
 1. Ein Leser kann sich einloggen und ausloggen (Status: fertig)
 2. Ein Leser kann ein Themenfeld anklicken und wird zu einem Zugangsknoten geleitet. (Status: fertig)
