@@ -6,7 +6,7 @@
 
 Willkommen zur Dokumentationsübersicht
 
-Jeder interessierte Entwickler und Designer ist herzlich eingeladen mitzumischen und mitzuschreiben, eine erste Übersicht findet ihr in der [[Spezifikation]], die Details in den Teilspezifikationen
+Jeder interessierte Entwickler und Designer ist herzlich eingeladen mitzumischen und mitzuschreiben, eine erste Übersicht findet ihr in der [[Spezifikation]], unsere Roadmap haben wir in Meilensteine unterteilt:
 
 * [[Version 1: Erste Vorführung]]
 * [[Version 2: Funktionsausbau]]
