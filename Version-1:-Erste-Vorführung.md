@@ -3,7 +3,7 @@
 - [Bedingungen](#bedingungen)
     - [Funktionsweise des Systems (Konzeption)](#funktionsweise-des-systems-konzeption)
     - [Darstellung ](#darstellung)
-    - [unktionalität](#unktionalitt)
+    - [Funktionalität](#funktionalitt)
     - [Vorführaufbau](#vorfhraufbau)
 - [Design](#design)
 - [Darstellung und Verhalten Frontend](#darstellung-und-verhalten-frontend)
