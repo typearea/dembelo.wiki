@@ -14,6 +14,7 @@ Jeder interessierte Entwickler und Designer ist herzlich eingeladen mitzumischen
 Technische Informationen gibt es unter:
 
 * [[Entwicklung]]
+ * [[Datenbank]]
 * [Installation](https://github.com/typearea/dembelo/blob/master/INSTALL.md)
 
 Um über die Aktualisierungen im Wiki auf dem laufenden zu bleiben gibt es einen
@@ -23,11 +24,20 @@ Um über die Aktualisierungen im Wiki auf dem laufenden zu bleiben gibt es einen
 
 Alle interessierten sind eingeladen in denn Konzeptionsthemen mitzuschreiben.
 
+* [[Konzeption Bezahlhürde]]
 * [[Konzeption Datenhaltung]]
 * [[Konzeption Datenimport]]
 * [[Konzeption Lesbarkeit]]
 * [[Konzeption Nutzerverwaltung]]
 * [[Konzeption Workflows]]
+ * [[Workflows-(Draft)]]
+
+## weitere Themen
+
 * [[Monetarisierung]]
 * [[Offene Themen]]
-* [[Konzeption Bezahlhürde]]
+* [[URL]]
+* [[Startseite]]
+* [[Silbentrennung]]
+* [[Share Funktion]]
+* [[Semantische Auszeichnung]]
