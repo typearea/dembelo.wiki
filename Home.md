@@ -7,10 +7,11 @@
 
 Willkommen zur Dokumentationsübersicht
 
-Jeder interessierte Entwickler und Designer ist herzlich eingeladen mitzumischen und mitzuschreiben, eine erste Übersicht findet ihr in der [[Spezifikation]], unsere Roadmap haben wir in Meilensteine unterteilt:
+Jeder interessierte Entwickler und Designer ist herzlich eingeladen mitzumischen und mitzuschreiben, eine erste Übersicht findet ihr in der Spezifikation:
 
-* [[Version 1: Erste Vorführung]]
-* [[Version 2: Funktionsausbau]]
+* [[Spezifikation]]
+ * [[Version 1: Erste Vorführung]]
+ * [[Version 2: Funktionsausbau]]
 
 Technische Informationen gibt es unter:
 
@@ -23,7 +24,7 @@ Um über die Aktualisierungen im Wiki auf dem laufenden zu bleiben gibt es einen
 
 ## Konzeptionsthemen
 
-Alle interessierten sind eingeladen in denn Konzeptionsthemen mitzuschreiben.
+Alle interessierten sind eingeladen in den Konzeptionsthemen mitzuschreiben.
 
 * [[Konzeption Bezahlhürde]]
 * [[Konzeption Datenhaltung]]
