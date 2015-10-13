@@ -1,3 +1,8 @@
+**Status:** Entwurf
+
+**Achtung:** Dieser Artikel muss aktualisiert werden!
+***
+
 ## Contents
 
 - [Die Konzeption ist abgeschlossen, wenn ...](#die-konzeption-ist-abgeschlossen-wenn-)
@@ -11,15 +16,12 @@
 
 <!-- end toc -->
 
-**Dies ist ein Konzeptionsartikel, der diskutiert werden kann und soll!**
-
-***
-
 Vergleiche: [Datenbank](https://github.com/typearea/dembelo/wiki/Entwicklung#datenbank)
 
 ## Die Konzeption ist abgeschlossen, wenn ...
 * es eine Handhabung für Knoten und Access-Knoten gibt
 * es eine Handhabung für LN-EIGENE, LN-FREMDE und EXTERNE Kopplungen gibt
+ * das Konzept von EXTERN zu Optinos-Knoten weiterentwickelt wurde
 * es eine Logik für Metadaten gibt
 
 ## Grundlegende Vorgaben
@@ -28,6 +30,7 @@ Vergleiche: [Datenbank](https://github.com/typearea/dembelo/wiki/Entwicklung#dat
 * Jeder Knoten braucht mindestens ein Elternelement und zwei Kindelemente
 * Als Elternelement kann ein Themenfeld oder ein anderer Textknoten dienen
 * Als Kindelement kann ein Textkonten des Lizenznehmers (LN-EIGEN), ein Textknoten eines anderen Lizenznehmers (LN-FREMD) oder ein externes Vorfinanzierungsportal (EXTERN) dienen.
+ * Als EXTERN werden Optionen auf neue Textknoten gesetzt.
 * Eine EXTERNE-Verlinkung muss regelmäßig auf Gültigkeit überprüft werden und nach Frist durch einen Textknoten ersetzt werden.
 * ...
 
