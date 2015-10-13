@@ -1,4 +1,5 @@
 **Status:** Diskussion, vgl.: [Forumsdiskussion:Bezahlhürde](http://dembelo.de/t/konzept-der-bezahlhuerde/30)
+***
 
 ## Contents
 
