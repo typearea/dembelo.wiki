@@ -11,8 +11,8 @@
 <!-- end toc -->
 
 ## verwendete Software
-* PHP (5.?)
-* Symfony (2.7.3)
+* PHP (>=5.5, <7.0)
+* Symfony (2.8)
 * Bootstrap (3.3.5)
 * jQuery (1.11.3)
 * Twig (1.19.0)
