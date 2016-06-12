@@ -1,10 +1,9 @@
-**Status:** Diskussion, vgl.: [Forumsdiskussion:Bezahlhürde](http://dembelo.de/t/konzept-der-bezahlhuerde/30)
+**Status:** in Diskussion
 ***
 
 ## Contents
 
 - [Grundkonzept (fest)](#grundkonzept-fest)
-- [Dummy für Version 1](#dummy-fr-version-1)
 - ["endgültige" Version](#endgltige-version)
 
 <!-- end toc -->
@@ -16,11 +15,8 @@ Nach der Erstellung ist der Text frei und kann kostenlos konsumiert werden, Rein
 
 Das bedeutet, dass die Preise innerhalb des Systems nicht für den Text berechnet werden, sondern für eine bequeme und optimierte Navigation zwischen den Texten.
 
-## Dummy für Version 1
-Bei jeder Kopplung erscheint die Abfrage: Bezahlen? Ja/Nein. Weiterleitung bei _ja_, verbleib auf Seite bei _nein_
-
 ## Betaversion
-Diese Version soll bereits zur geschlossenen Beta realisiert sein, ohne dass Geld fließt, später soll sie mit https://www.patreon.com/ verbunden werden.
+Diese Version soll bereits zur geschlossenen Beta realisiert sein, ohne dass Geld fließt, später soll sie mit https://www.patreon.com/ oder http://laterpay.com verbunden werden.
 
 Alle [[Optionsknoten]] haben eine gemeinsame Laufzeit von 14 Tagen, während dieser Zeit wird von jedem Optionsknoten aus, Geld für den allgemein nächsten Textknoten gesammelt. Das heißt, dass das Geld in einen gemeinsamen Pott geht, die Einzelbeträge aber den einzelnen Optionen gutgeschrieben werden, diese Gutschriften werden als Prioritätspunkte und Realisierungsrang im Optionsknoten angezeigt.
 
