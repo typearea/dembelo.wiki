@@ -16,6 +16,8 @@ Dembelo ist
 
 ##Laufende Realisierungsphase (geschlossene Beta)
 
+Version 2 ist erreicht, wenn ...
+
 * man Texte eingeben und editieren kann
  * [[Konzeption Datenimport]]
 * man sich über übliche Wege registrieren und einloggen kann
