@@ -53,8 +53,8 @@ Vergleiche: [Datenbank](https://github.com/typearea/dembelo/wiki/Entwicklung#dat
 ## Evolution eines Textknotens
 
 1. OPTION: Zuerst wird die Option für einen Textknoten angelegt, sie besteht aus einem Titel der auch als Auswahl im Elternknoten angezeigt wird und einer Kurzinfo, die beschreibt, was bei Finanzierung in diesem Knoten realisiert wird.
-* Jede Option wird mit dem Founding-Konzept ausgestattet, vergleiche hierzu die unterschiedlichen Konzepte je Ausbauphase.
-* ggf. muss der Preis und die Laufzeit nachgerüstet werden.
+ * Jede Option wird mit dem Founding-Konzept ausgestattet, vergleiche hierzu die unterschiedlichen Konzepte je Ausbauphase.
+ * ggf. muss der Preis und die Laufzeit nachgerüstet werden.
 2. TEXTKNOTEN: Die Finanzierungsphase läuft bis zur Fertigstellung des Textes. Danach wird die Option durch einen validen Textknoten ersetzt.
 
 ## Evolution eines Textbaums
