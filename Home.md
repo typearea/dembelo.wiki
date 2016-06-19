@@ -1,46 +1,42 @@
-## Contents
+Mit Dembelo soll Literaturproduzenten die Möglichkeit eröffnet werden, nicht lineare Inhalte in Kooperation mit der Leserschaft und Community zu publizieren und nach modernen Wirtschaftskonzepten wie dem Crowdfunding zu monetarisieren. 
 
-- [Konzeptionsthemen](#konzeptionsthemen)
-- [weitere Themen](#weitere-themen)
+Dabei gelten folgende Prämissen:
 
-<!-- end toc -->
+Dembelo ist
+* minimalistisch
+* leseoptimiert
+* offen
 
-Willkommen zur Dokumentationsübersicht
+## Allgemeines
 
-Jeder interessierte Entwickler und Designer ist herzlich eingeladen mitzumischen und mitzuschreiben, eine erste Übersicht findet ihr in der Spezifikation:
+*[Installation](https://github.com/typearea/dembelo/blob/master/INSTALL.md)
+*[[Spezifikation]]
+*[[Entwicklung]]
+*[Feed für Änderungen im Wiki](https://github.com/typearea/dembelo/wiki.atom)
 
-* [[Spezifikation]]
- * [[Version 1: Erste Vorführung]]
- * [[Version 2: Funktionsausbau]]
+##Laufende Realisierungsphase (geschlossene Beta)
 
-Technische Informationen gibt es unter:
-
-* [[Entwicklung]]
- * [[Datenbank]]
-* [Installation](https://github.com/typearea/dembelo/blob/master/INSTALL.md)
-
-Um über die Aktualisierungen im Wiki auf dem laufenden zu bleiben gibt es einen
-[Feed für Änderungen im Wiki](https://github.com/typearea/dembelo/wiki.atom)
-
-## Konzeptionsthemen
-
-Alle interessierten sind eingeladen in den Konzeptionsthemen mitzuschreiben.
-
-* [[Konzeption Bezahlhürde]]
-* [[Konzeption Datenhaltung]]
-* [[Konzeption Datenimport]]
-* [[Konzeption Lesbarkeit]]
-* [[Konzeption Nutzerverwaltung]]
-* [[Konzeption Workflows]]
- * [[Workflows-(Draft)]]
+* man Texte eingeben und editieren kann
+ * [[Konzeption Datenimport]]
+* man sich über übliche Wege registrieren und einloggen kann
+* man Zahlungsdaten eingeben kann und einen Kauf tätigen
+* man angebotene Optionen durch eine freie Spende unterstützen kann
+ * [[Konzeption Bezahlhürde]]
+* der Text leseoptimiert auf allen gängigen Geräten angezeigt wird
+ * [[Konzeption Lesbarkeit]]
+* man Inhalte Teilen kann
+ * [[Share Funktion]]
 
 ## weitere Themen
 
+* [[Konzeption Datenhaltung]]
+* [[Konzeption Nutzerverwaltung]]
+* [[Konzeption Workflows]]
+ * [[Workflows-(Draft)]]
 * [[Monetarisierung]]
 * [[Offene Themen]]
 * [[URL]]
 * [[Startseite]]
 * [[Silbentrennung]]
-* [[Share Funktion]]
 * [[Semantische Auszeichnung]]
 * [[Portfolio späterer Möglichkeiten]]
