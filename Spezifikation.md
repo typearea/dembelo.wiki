@@ -8,8 +8,7 @@
 - [Realisierung](#realisierung)
     - [Ausgangssituation  ](#ausgangssituation)
     - [RL1 - Erste Vorführbarkeit](#rl1-erste-vorfhrbarkeit)
-    - [RL2 - Erste Veröffentlichung](#rl2-erste-verffentlichung)
-    - [RL3 - Statistische Erfassung der Leserbewegungen und Qualitätsmanagement](#rl3-statistische-erfassung-der-leserbewegungen-und-qualittsmanagement)
+    - [RL2 - geschlossene Beta](#rl2-geschlossene-Beta)
 
 <!-- end toc -->
 
