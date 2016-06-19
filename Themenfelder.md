@@ -9,3 +9,7 @@
 * Weitere Zusammenfassungen von Clustern zu gemeinsamen Themenfeldern werden konzipiert, sobald eine Zusammenfassung nötig wird.
 
 **Es gibt NIE mehr als acht Themenfelder!**
+
+Die Cluster kommen zuerst aus unserem eigenen Portfolio, später über Aquise von LN. 
+
+Die LN bestimmen vorerst nicht in welches Themenfeld ihr Cluster kommt, das entscheidet der Admin der entsprechenden Dembeloinstanz. Die Einordnung in ein Themenfeld erfolgt bei der erstmaligen Prüfung und Freischaltung eines neuen Clusters.
