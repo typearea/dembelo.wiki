@@ -102,5 +102,6 @@ Im zweiten Schritt soll Dembelo als Veröffentlichungsplattform für einen reale
 * man Zahlungsdaten eingeben kann und einen Kauf tätigen
 * man angebotene Textknoten durch eine freie Spende unterstützen kann
 * der Text leseoptimiert auf allen gängigen Geräten angezeigt wird
+* man Inhalte Teilen kann
 
 **REALISIERUNG LÄUFT**
