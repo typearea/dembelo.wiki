@@ -8,12 +8,8 @@
 - [Die Konzeption ist abgeschlossen, wenn ...](#die-konzeption-ist-abgeschlossen-wenn-)
 - [Grundlegende Vorgaben](#grundlegende-vorgaben)
 - [Konzept eines Textknotens (erste Notizen)](#konzept-eines-textknotens-erste-notizen)
-- [Evolution eines Textknotens](#evolution-eines-textknotens)
-    - [Import einer Twine-Datei](#import-einer-twinedatei)
-    - [gescheiterte Finanzierung einer Option](#gescheiterte-finanzierung-einer-option)
-    - [erfolgreiche Finanzierung einer Option](#erfolgreiche-finanzierung-einer-option)
-    - [Re-Import der Twine-Datei](#reimport-der-twinedatei)
-
+- [Evolution eines Textknotens]
+- [Evolution eines Textbaums]
 <!-- end toc -->
 
 Vergleiche: [Datenbank](https://github.com/typearea/dembelo/wiki/Entwicklung#datenbank)
