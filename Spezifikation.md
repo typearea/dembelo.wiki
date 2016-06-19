@@ -81,8 +81,6 @@ Die Installation erfolgt anhand der [INSTALL.md](https://github.com/typearea/dem
 ### RL1 - Erste Vorführbarkeit
 Im ersten Schritt soll Dembelo zukünftigen Mitwirkenden und Investoren vorführbar gemacht werden. Hierfür wird eine Umfassende Konzeption, Grundfunktionalität in der Datenhaltung und Darstellung, Nutzerverwaltung und Login, sowie die Simulation einer Zahlungshürde benötigt.
 
-[[Version 1: Erste Vorführung]]
-
 #### Version 1 ist erreicht, wenn ...
 
 * die technische Funktionsweise des Systems klar ist, 
@@ -93,10 +91,10 @@ Im ersten Schritt soll Dembelo zukünftigen Mitwirkenden und Investoren vorführ
 * die Textknoten in der Datenbank abgelegt und wieder ausgelesen werden können
 * der [Leseprozess](https://github.com/typearea/dembelo/wiki/Konzeption-Workflows#leseprozess) realisiert ist.
 
-### RL2 - Erste Veröffentlichung
-Im zweiten Schritt soll Dembelo als Veröffentlichungsplattform für einen realen Text dienen. Hierfür wird der endgültige Funktionsumgang in der Darstellung benötigt, eine mit Sozialen Netzwerken Cooperierende Benutzerverwaltung, Zahlungsmodalitäten für Abo, Prepaid und Laterpay, sowie fortgeschrittene Funktionen beim Import und der Inhaltsverwaltung. Es muss ein Konzept und eine rudimentäre Realisierung des Vorfinanzierungsmodells vorliegen.
+**ERREICHT Juni 2016**
 
-Vergleiche hierfür [[Version 2: Funktionsausbau]]
+### RL2 - Geschlossene Beta
+Im zweiten Schritt soll Dembelo als Veröffentlichungsplattform für einen realen Text dienen. Hierfür wird der endgültige Funktionsumgang in der Darstellung benötigt, eine mit Sozialen Netzwerken Cooperierende Benutzerverwaltung, Zahlungsmodalitäten für Abo, Prepaid und Laterpay, sowie fortgeschrittene Funktionen beim Import und der Inhaltsverwaltung. Es muss ein Konzept und eine rudimentäre Realisierung des Vorfinanzierungsmodells vorliegen.
 
 #### Version 2 ist erreicht, wenn ...
 
@@ -106,7 +104,4 @@ Vergleiche hierfür [[Version 2: Funktionsausbau]]
 * man angebotene Textknoten durch eine freie Spende unterstützen kann
 * der Text leseoptimiert auf allen gängigen Geräten angezeigt wird
 
-### RL3 - Statistische Erfassung der Leserbewegungen und Qualitätsmanagement
-Die Lesepfade, wie auch die Bewegungen der Nutzer im System müssen geloggt und aufgearbeitet werden. Die Texte müssen semantisch aufgearbeitet sein und gegen eine DTD validiert werden. Die Texte müssen in ihrer formalen Richtigkeit validiert werden können und potenzielle Verbindungen zwischen Texte müssen automatisch ausgegeben werden können.
-
-Wird fortgesetzt
+**REALISIERUNG LÄUFT**
