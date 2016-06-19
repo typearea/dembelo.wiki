@@ -2,7 +2,7 @@ Mit Dembelo soll Literaturproduzenten die Möglichkeit eröffnet werden, nicht l
 
 Dabei gelten folgende Prämissen:
 
-Dembelo ist
+**Dembelo ist ...**
 * minimalistisch
 * leseoptimiert
 * offen
@@ -26,6 +26,7 @@ Version 2 ist erreicht, wenn ...
  * [[Konzeption Bezahlhürde]]
 * der Text leseoptimiert auf allen gängigen Geräten angezeigt wird
  * [[Konzeption Lesbarkeit]]
+ * [[Themenfelder]]
 * man Inhalte Teilen kann
  * [[Share Funktion]]
 
