@@ -6,6 +6,8 @@
 
 <!-- end toc -->
 
+Nach jedem Text, vor den Auswahloptionen befindet sich eine Zeile mit Icons der einzelnen Share-Optionen.
+
 Aus jedem Textknoten heraus wird die [[URL]] des Textknotens ausgegeben. Folgt man dieser URL von Außen ins System ist der Aufruf des Textes kostenfrei, erfordert weder Anmeldung noch Zahlungsdaten. 
 
 * Handelt es sich um einen ACCESS-Knoten ist der Aufruf eines Alternativen ACCESS-Knotens über die [[Skip-Funktion]] ebenfalls kostenlos.
