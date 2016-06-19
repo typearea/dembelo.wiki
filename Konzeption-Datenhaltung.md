@@ -8,8 +8,8 @@
 - [Die Konzeption ist abgeschlossen, wenn ...](#die-konzeption-ist-abgeschlossen-wenn-)
 - [Grundlegende Vorgaben](#grundlegende-vorgaben)
 - [Konzept eines Textknotens (erste Notizen)](#konzept-eines-textknotens-erste-notizen)
-- [Evolution eines Textknotens]
-- [Evolution eines Textbaums]
+- [Evolution eines Textknotens](#evolution-eines-Textknotens)
+- [Evolution eines Textbaums](#evolution-eines-Textbaums)
 <!-- end toc -->
 
 Vergleiche: [Datenbank](https://github.com/typearea/dembelo/wiki/Entwicklung#datenbank)
