@@ -22,6 +22,8 @@ Alle [[Optionsknoten]] haben eine gemeinsame Laufzeit von 14 Tagen, während die
 
 Alle 14 Tage wird der Text mit dem höchsten Rang manuell auf [[Schreibprozessknoten]] gesetzt und die Optionen mit den geringsten Werten manuell durch andere Optionen ersetzt oder gelöscht. 
 
+In dieser Phase gibt es auch noch keinen Zielbetrag, idealerweise wird das Geld alle 14 Tage eingesackt und der Betrag zu Marketingzwecken an den Knoten geschrieben.
+
 ## Endversion
 Jeder Optionsknoten hat eine individuelle Ablaufzeit, während der Spenden für exakt diesen Knoten gesammelt werden, wenn am Ende der Ablaufzeit die Zielsumme erreicht wurde, wird der Optionsknoten automatisch auf "Schreibprozessknoten" gesetzt und das Geld umgebucht. 
 
