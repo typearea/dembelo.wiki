@@ -9,10 +9,10 @@ Dembelo ist
 
 ## Allgemeines
 
-*[Installation](https://github.com/typearea/dembelo/blob/master/INSTALL.md)
-*[[Spezifikation]]
-*[[Entwicklung]]
-*[Feed für Änderungen im Wiki](https://github.com/typearea/dembelo/wiki.atom)
+* [Installation](https://github.com/typearea/dembelo/blob/master/INSTALL.md)
+* [[Spezifikation]]
+* [[Entwicklung]]
+* [Feed für Änderungen im Wiki](https://github.com/typearea/dembelo/wiki.atom)
 
 ##Laufende Realisierungsphase (geschlossene Beta)
 
