@@ -23,7 +23,7 @@ Version 2 ist erreicht, wenn ...
 * man sich über übliche Wege registrieren und einloggen kann
 * man Zahlungsdaten eingeben kann und einen Kauf tätigen
  * [[Monetarisierung]]
- * [[Zahlungshürde]]
+ * [[Leistungshürde]]
 * man angebotene Optionen durch eine freie Spende unterstützen kann
  * [[Konzeption Bezahlhürde]]
 * der Text leseoptimiert auf allen gängigen Geräten angezeigt wird
