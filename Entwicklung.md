@@ -24,7 +24,6 @@
  * Composer (1.0-dev)
 * Composer
 * Vagrant
- * Puppet
  * Ubuntu
  * nginx
 * Webix
