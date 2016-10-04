@@ -13,6 +13,7 @@ Dabei gelten folgende Prämissen:
 * [[Spezifikation]]
 * [[Entwicklung]]
 * [Feed für Änderungen im Wiki](https://github.com/typearea/dembelo/wiki.atom)
+* [[Roadmap]]
 
 ##Laufende Realisierungsphase (geschlossene Beta)
 
