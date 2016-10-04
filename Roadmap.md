@@ -6,3 +6,5 @@ Die Bezahlhürde soll - je nach Machbarkeit - mit LaterPay implementiert worden 
 * Die Finanzierungsseiten sollen zu Patreon führen. Dazu muss die Bezahlhürde für diese Knoten deaktiviert werden. Die Finanzierungsknoten sollen einen bestimmten Aufbau haben und einen Link zu Patreon beinhalten.
 * Eine Integration von Social Media soll als Demonstration vorhanden sein. Facebook oder Twitter - je nachdem, was einfacher zu integrieren ist.
 * Das neue Design soll für Version 2 fertig und implementiert sein.
+
+Die Issues dafür werden im [Meilenstein v2.0.0](https://github.com/typearea/dembelo/milestone/15) gesammelt.
