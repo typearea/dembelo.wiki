@@ -7,16 +7,20 @@
 <!-- end toc -->
 
 ## Über Twine
-Als erstes ist es am einfachste die Textknoten unter Twine anzuordnen und dann zu importieren.
+Als erstes ist es am einfachsten die Textknoten unter Twine anzuordnen und dann zu importieren.
 
 ## Notizen
 * Der Code ist (natürlich) möglichst simpel zu halten, da im späteren Verlauf sicherlich noch neue/andere Anforderungen kommen werden.
-* Erstmal nur einen Import über die Shell implementieren, um sich noch nicht festlegen zu müssen, wir es in der Oberfläche aussehen soll: ``php app/console dembelo:import --file=datei.tw --licensee=Lorem --topic=Ipsum``
+* Es gibt einen Import über die Shell: ``php app/console dembelo:import --file=datei.tw --licensee=Lorem --topic=Ipsum``
+* Zusätzlich kann man im Backend Importdateien, die einem Lizenznehmer zugeordnet sind, verwalten und importieren
 * Es sollen keine Textknoten über den Import gelöscht werden können.
-* Erstmal wird es keine Möglichkeit geben, vorhandene Textknoten zu aktualisieren
+* Es soll eine Möglichkeit geben, Twine-Dateien zu reimportieren, um neu hinzugekommene Textknoten hinzufügen zu können und Tippfehler korrigieren zu können.
 * Die Verknüpfungen zwischen den Textknoten sieht wie folgt aus. Jeder Textknoten hat ein Feld "hitches", welches eine Collection ist: ``[{descr: "foobar", textnodeId: "123h23"}, ...]``
 * Repo ist https://bitbucket.org/klembot/twinejs
 * Die importierten Texte sollten bereits im Frontend einsehbar sein.
+
+## Twine-Konventionen
+* Knoten haben ein Tag in der Form "ID:<string>", wobei _<string>_ eine beliebige, doch innerhalb der Twine-Datei eindeutige ID ist. Dies wird benötigt, um einen Textknoten beim Re-Import eindeutig bestimmen zu können.
 
 ## offene Punkte
 * Was kann in einer Twine-Datei stehen? Können Knoten als Optionen markiert werden?
