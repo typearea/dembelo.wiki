@@ -49,11 +49,15 @@ Die Code Coverage kann wie folgt ermittelt werden:
 
 `vagrant@precise64:/vagrant/www$ ./vendor/phpunit/phpunit/phpunit -c app/ --coverage-text`
 
+## Definition of Done
+* Codesniffer muss durchlaufen
+* Testabdeckung durch Unittests muss gegeben sein (im PHP-Bereich, im JavaScript derzeit noch nicht)
+* Eine zweite Person muss drübergeschaut oder getestet haben.
+* Eventuell vorhandene Dokumentation im Wiki muss auf den neusten Stand gebracht worden sein, gegebenenfalls muss neue Dokumentation geschrieben werden.
+* Es soll möglichst weit nach den Vorgaben von Clean Code gearbeitet worden sein.
+
 ## Datenbank
 Siehe [[Datenbank]].
-
-## Zusätzliche Hilfsprogramme
-Gibt es bevorzugte Programmiersprachen/Technologien, die bei denjenigen Hilfsprogrammen zum Einsatz kommen sollen, welche den Online-Betrieb unterstützen? C++ + Qt?
 
 ## Anforderungen an Webserver
 * Shell-Zugriff
