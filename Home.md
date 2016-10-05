@@ -33,6 +33,9 @@ Version 2 ist erreicht, wenn ...
 * man Inhalte Teilen kann
  * [[Share Funktion]]
 
+Siehe [[Roadmap]]
+
+
 ## weitere Themen
 
 * [[Konzeption Datenhaltung]]
