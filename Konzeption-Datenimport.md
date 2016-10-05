@@ -21,6 +21,7 @@ Als erstes ist es am einfachsten die Textknoten unter Twine anzuordnen und dann 
 
 ## Twine-Konventionen
 * Knoten haben ein Tag in der Form "ID:<string>", wobei _<string>_ eine beliebige, doch innerhalb der Twine-Datei eindeutige ID ist. Dies wird benötigt, um einen Textknoten beim Re-Import eindeutig bestimmen zu können.
+* Knoten, die keine Folgeknoten haben, sind Finanzierungsknoten.
 
 ## offene Punkte
-* Was kann in einer Twine-Datei stehen? Können Knoten als Optionen markiert werden?
+* Was kann in einer Twine-Datei stehen?
