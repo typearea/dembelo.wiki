@@ -34,6 +34,10 @@ Dembelo nutzt [Travis](https://travis-ci.org/typearea/dembelo) als Build-Server.
 ## PHP 7
 Nachdem travis nun mongo für PHP7 unterstützt, können wir den Code nun PHP7-kompatibel machen ([#170](../issues/170)). PHP5 muss aber vorerst unterstützt bleiben, da unser Root-Server für waszulesen.de derzeit noch kein PHP7 kann. Ein früher Umstieg auf PHP7 ist dennoch geplant.
 
+## Konventionen für github/waffle
+* Im Commit-Kommentar wird die Issue-Nummer referenziert, damit die Commits im Issue angezeigt werden, z.B.: "issue #666, bla bla bla"
+* Im Titel eines Pull Requests steht die Issue-Nummer, damit Waffle Ursprungs- und PR-Issue zusammenfassen kann, z.B.: "bla bla bla resolves #666" (Quelle: [Waffle](https://github.com/waffleio/waffle.io/wiki/FAQs#prs-and-issues))
+
 ## Coding Standards
 Mittels CodeSniffer kann der Quellcode nach Formatierungsschwächen durchsucht werden. In Vagrant kann man hierzu folgenden Befehl aufrufen:
 
