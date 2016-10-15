@@ -29,10 +29,7 @@
 * Webix 3
 
 ## Build Server
-Dembelo nutzt [Travis](https://travis-ci.org/typearea/dembelo) als Build-Server. Dort werden die Composer-Abhängigkeiten installiert und die Unittests aufgerufen. Getestet wird derzeit mit PHP 5.4 und PHP 5.5. HHVM schlug fehl, wird aber auch nicht als relevant eingestuft. phpcs soll hier ebenso wie eine Überprüfung der Code Coverage noch hinzugefügt werden.
-
-## PHP 7
-Nachdem travis nun mongo für PHP7 unterstützt, können wir den Code nun PHP7-kompatibel machen ([#170](../issues/170)). PHP5 muss aber vorerst unterstützt bleiben, da unser Root-Server für waszulesen.de derzeit noch kein PHP7 kann. Ein früher Umstieg auf PHP7 ist dennoch geplant.
+Dembelo nutzt [Travis](https://travis-ci.org/typearea/dembelo) als Build-Server. Dort werden die Composer-Abhängigkeiten installiert und die Unittests aufgerufen. Getestet wird derzeit mit PHP 5.6 und PHP 7.0. HHVM schlug fehl, wird aber auch nicht als relevant eingestuft. phpcs soll hier ebenso wie eine Überprüfung der Code Coverage noch hinzugefügt werden.
 
 ## Konventionen für github/waffle
 * Im Commit-Kommentar wird die Issue-Nummer referenziert, damit die Commits im Issue angezeigt werden, z.B.: "issue #666, bla bla bla"
