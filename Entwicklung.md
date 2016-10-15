@@ -11,22 +11,22 @@
 <!-- end toc -->
 
 ## verwendete Software
-* PHP (>=5.5, <7.0)
-* Symfony (2.8)
+* PHP (>=5.6)
+* Symfony (3.1)
 * Bootstrap (3.3.5)
 * jQuery (1.11.3)
-* Twig (1.19.0)
+* Twig (1.22)
 * MongoDB
 * Entwicklungswerkzeuge
- * PHPUnit (4.8.6)
- * CodeSniffer (2.3.3)
+ * PHPUnit (5.6.1)
+ * CodeSniffer (2.7.0)
  * xdebug
  * Composer (1.0-dev)
 * Composer
 * Vagrant
- * Ubuntu
- * nginx
-* Webix 2.5
+ * Debian 8.6
+ * nginx 1.6.2
+* Webix 3
 
 ## Build Server
 Dembelo nutzt [Travis](https://travis-ci.org/typearea/dembelo) als Build-Server. Dort werden die Composer-Abhängigkeiten installiert und die Unittests aufgerufen. Getestet wird derzeit mit PHP 5.4 und PHP 5.5. HHVM schlug fehl, wird aber auch nicht als relevant eingestuft. phpcs soll hier ebenso wie eine Überprüfung der Code Coverage noch hinzugefügt werden.
