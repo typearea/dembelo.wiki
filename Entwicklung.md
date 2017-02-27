@@ -12,7 +12,7 @@
 
 ## verwendete Software
 * PHP (>=5.6)
-* Symfony (3.1)
+* Symfony (3.2)
 * Bootstrap (3.3.5)
 * jQuery (1.11.3)
 * Twig (1.22)
