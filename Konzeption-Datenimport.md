@@ -9,6 +9,8 @@
 ## Über Twine
 Als erstes ist es am einfachsten die Textknoten unter Twine anzuordnen und dann zu importieren.
 
+Derzeit unterstützen wir ausschließlich Twine 2.0.8. Der Status von 2.0.9 ist unbekannt, ab 2.0.10 (inkl. 2.1.x) existiert das Problem, dass das html-Format Attribute ohne Wert benutzt, wodurch es kein valides XML mehr ist.
+
 ## Notizen
 * Der Code ist (natürlich) möglichst simpel zu halten, da im späteren Verlauf sicherlich noch neue/andere Anforderungen kommen werden.
 * Es gibt einen Import über die Shell: ``php app/console dembelo:import --file=datei.tw --licensee=Lorem --topic=Ipsum``
