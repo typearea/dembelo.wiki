@@ -11,18 +11,15 @@
 <!-- end toc -->
 
 ## verwendete Software
-* PHP (>=5.6)
+* PHP (>=7.1)
 * Symfony (3.2)
-* Bootstrap (3.3.5)
-* jQuery (1.11.3)
 * Twig (1.22)
 * MongoDB
 * Entwicklungswerkzeuge
- * PHPUnit (5.6.1)
+ * PHPUnit (6.2.1)
  * CodeSniffer (2.7.0)
  * xdebug
  * Composer (1.0-dev)
-* Composer
 * Vagrant
  * Debian 8.6
  * nginx 1.6.2
