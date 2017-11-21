@@ -1,11 +1,11 @@
 ## "Alles Bullshit"-Version
 
 * waszulesen.de geht mit der aktuell stabilsten Version online
-** Zahlungshürde zwischen den Knoten ist abgeschaltet
-** Finanzierungsknoten sind statische Seiten mit einem Paypal-Spendebutton
+  * Zahlungshürde zwischen den Knoten ist abgeschaltet
+  * Finanzierungsknoten sind statische Seiten mit einem Paypal-Spendebutton
 * Registrierung und Login sind abgeschaltet.
-** (Aufforderung zur Registrierung nach dritter Ebene um eMail-Adressen für einen Newsletter zu sammeln)
-** Registrierung erfordert nur eine gültige eMail-Adresse und ein Passwort
+  * (Aufforderung zur Registrierung nach dritter Ebene um eMail-Adressen für einen Newsletter zu sammeln)
+  * Registrierung erfordert nur eine gültige eMail-Adresse und ein Passwort
 * Das Menü enthält Links zu Blogseiten die das Projekt erklären und zu einem Gitter/slack/Discord/Forum in dem über die Texte und das Projekt diskutiert werden kann.
 
 
