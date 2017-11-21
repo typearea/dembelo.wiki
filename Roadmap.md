@@ -7,6 +7,11 @@
   * (Aufforderung zur Registrierung nach dritter Ebene um eMail-Adressen für einen Newsletter zu sammeln)
   * Registrierung erfordert nur eine gültige eMail-Adresse und ein Passwort
 * Das Menü enthält Links zu Blogseiten die das Projekt erklären und zu einem Gitter/slack/Discord/Forum in dem über die Texte und das Projekt diskutiert werden kann.
+  * Verlinkung zum Inhalts-Newsletter in dem jeden Monat über neue Knoten informiert wird.
+
+### Ausbau der "Alles Bullshit"-Version
+
+* Unter jedem Knoten ist auch ein Link in die noch zu schaffende Community-Basis, in der man Kommentare zu dem Text abgeben kann.
 
 
 ## Version 2 (Betastart)
