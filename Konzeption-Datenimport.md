@@ -25,6 +25,7 @@ Derzeit unterstützen wir ausschließlich Twine 2.0.8. Der Status von 2.0.9 ist 
 * Knoten haben ein Tag in der Form "ID:[string]", wobei _[string]_ eine beliebige, doch innerhalb der Twine-Datei eindeutige ID ist. Dies wird benötigt, um einen Textknoten beim Re-Import eindeutig bestimmen zu können.
 * Knoten, die keine Folgeknoten haben, sind Finanzierungsknoten.
 * Finanzierungsknoten haben ein Tag in der Form "TARGET:[target]", wobei _[target]_  eine beliebige Zahl ist, die den Europreis darstellt. Dezimaltrenner ist _._ (Punkt).
+* Es kann markup-Code genutzt werden. Dafür ist http://parsedown.org/tests/ eingebunden.
 
 ## offene Punkte
 * Was kann in einer Twine-Datei stehen?
